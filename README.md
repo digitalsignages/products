@@ -4,6 +4,18 @@ EELLNET is a Shenzhen-based manufacturer of LCD/LED digital signage solutions, s
 
 Official website: [www.eellnetsignage.com](https://www.eellnetsignage.com/?utm_source=github&utm_medium=referral&utm_campaign=products)
 
+## Commercial Tablets
+
+| Model | Product | Website |
+|---|---|---|
+| [ELF1109T](products/tablet/ELF1109T/) | ELF1109T 10.95-Inch Commercial Android Tablet with Capacitive Touch and PoE | [View](https://www.eellnetsignage.com/products/tablet/elf1109t-commercial-android-tablet?utm_source=github&utm_medium=referral&utm_campaign=products) |
+
+## Indoor LCD Displays
+
+| Model | Product | Website |
+|---|---|---|
+| [HYY-TA1533L](products/indoor-lcd/HYY-TA1533L/) | 15.6 Inch Indoor LCD Advertising Display — Android Desktop Digital Signage with Capacitive Touch and PoE | [View](https://www.eellnetsignage.com/products/indoor-lcd/desktop-digital-signage-15-6-inch?utm_source=github&utm_medium=referral&utm_campaign=products) |
+
 ## Interactive Kiosks
 
 | Model | Product | Website |
@@ -19,4 +31,4 @@ Official website: [www.eellnetsignage.com](https://www.eellnetsignage.com/?utm_s
 
 ---
 
-1 product · Product information from the official website.
+3 products · Product information from the official website.
