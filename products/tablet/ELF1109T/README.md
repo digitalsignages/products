@@ -51,9 +51,13 @@ The EELLNET ELF1109T is a 10.95-inch commercial Android tablet built for fixed i
 
 The connector cluster sits along the bottom edge of the white frame, next to the mounting holes. From here you can run a TF card, a 3.5 mm earphone connection, a USB 3.0 host device, a USB for serial (TTL) link, RJ45 Ethernet, a Type-C connection and the DC 12V power input. Having serial, USB and Ethernet on the same edge simplifies wiring inside a fixture or wall recess, because all cables leave the device in one direction.
 
+![Bottom Port Layout for System Integration](images/07-ports.jpg)
+
 ### 258.2 × 169.45 × 20.25 mm Housing
 
 The line drawing shows the overall outline plus the bottom port positions, so you can check clearances against your own cut-out or bracket before ordering. The device measures 258.2×169.45×20.25 mm and carries a 10.95-inch panel with 1920×1200 resolution in a 16:10 aspect ratio. The 20.25 mm body depth leaves room behind the panel for the connectors shown on the drawing.
+
+![258.2 × 169.45 × 20.25 mm Housing](images/08-dimension.jpg)
 
 ### Rear Panel, Ventilation and Mounting Points
 
@@ -64,6 +68,8 @@ The rear view shows the back panel, the ventilation openings and the mounting ho
 ### Built-in Stereo Speakers
 
 A speaker grille is built into the rear housing, feeding two 4Ω 2W speakers. This lets the tablet play announcement audio or promotional sound alongside on-screen content without adding external speakers. Because the grille faces away from the viewer, keep a small gap between the rear housing and the wall so sound is not blocked.
+
+![Built-in Stereo Speakers](images/09-back.jpg)
 
 ### Promotional Content on a Compact Screen
 
