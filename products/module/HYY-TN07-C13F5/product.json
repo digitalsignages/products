@@ -1,0 +1,166 @@
+{
+  "model": "HYY-TN07-C13F5",
+  "brand": "EELLNET",
+  "name": {
+    "en": "7 inch LCD Touch Display Module — 1024*600 IPS Panel with 5-Point Capacitive Touch",
+    "zh": "7 英寸 LCD 触摸显示模组 — 1024*600 IPS 面板，支持 5 点电容触摸"
+  },
+  "category": {
+    "key": "module",
+    "en": "Display Modules",
+    "zh": "显示模组"
+  },
+  "url": {
+    "en": "https://www.eellnetsignage.com/products/module/7-inch-lcd-touch-display-module?utm_source=github&utm_medium=referral&utm_campaign=products",
+    "zh": "https://www.eellnetsignage.com/zh/products/module/7-inch-lcd-touch-display-module?utm_source=github&utm_medium=referral&utm_campaign=products"
+  },
+  "specs": {
+    "en": [
+      {
+        "key": "Screen Size",
+        "value": "7 inch"
+      },
+      {
+        "key": "Resolution",
+        "value": "1024*600"
+      },
+      {
+        "key": "Aspect Ratio",
+        "value": "16:9"
+      },
+      {
+        "key": "Panel Type",
+        "value": "IPS"
+      },
+      {
+        "key": "Brightness",
+        "value": "350 nits"
+      },
+      {
+        "key": "Contrast Ratio",
+        "value": "700"
+      },
+      {
+        "key": "Viewing Angle",
+        "value": "89/89/89/89 °"
+      },
+      {
+        "key": "Touch Type",
+        "value": "Capacitive Touch"
+      },
+      {
+        "key": "Touch Points",
+        "value": "5"
+      },
+      {
+        "key": "Active Area",
+        "value": "154.22×85.92 mm"
+      },
+      {
+        "key": "Display Interface",
+        "value": "MIPI 40P"
+      },
+      {
+        "key": "Touch Interface",
+        "value": "IIC 10P"
+      },
+      {
+        "key": "Touch IC",
+        "value": "GT9271"
+      },
+      {
+        "key": "Surface Hardness",
+        "value": ">6H"
+      },
+      {
+        "key": "Dimensions",
+        "value": "177.37×111.4×6.2 mm"
+      },
+      {
+        "key": "Net Weight",
+        "value": "0.32 kg"
+      },
+      {
+        "key": "Operating Temperature",
+        "value": "0~40 ℃"
+      }
+    ],
+    "zh": [
+      {
+        "key": "屏幕尺寸",
+        "value": "7 inch"
+      },
+      {
+        "key": "分辨率",
+        "value": "1024*600"
+      },
+      {
+        "key": "屏幕比例",
+        "value": "16:9"
+      },
+      {
+        "key": "面板类型",
+        "value": "IPS"
+      },
+      {
+        "key": "亮度",
+        "value": "350 nits"
+      },
+      {
+        "key": "对比度",
+        "value": "700"
+      },
+      {
+        "key": "可视角度",
+        "value": "89/89/89/89 °"
+      },
+      {
+        "key": "触摸类型",
+        "value": "电容触摸"
+      },
+      {
+        "key": "触摸点数",
+        "value": "5"
+      },
+      {
+        "key": "显示区尺寸",
+        "value": "154.22×85.92 mm"
+      },
+      {
+        "key": "显示接口",
+        "value": "MIPI 40P"
+      },
+      {
+        "key": "触摸接口",
+        "value": "IIC 10P"
+      },
+      {
+        "key": "触摸芯片",
+        "value": "GT9271"
+      },
+      {
+        "key": "表面硬度",
+        "value": ">6H"
+      },
+      {
+        "key": "整机尺寸",
+        "value": "177.37×111.4×6.2 mm"
+      },
+      {
+        "key": "净重",
+        "value": "0.32 kg"
+      },
+      {
+        "key": "工作温度",
+        "value": "0~40 ℃"
+      }
+    ]
+  },
+  "images": [
+    "images/01-front.jpg",
+    "images/02-back.jpg",
+    "images/03-side.jpg",
+    "images/04-dimension.jpg",
+    "images/05-ports.jpg"
+  ]
+}
