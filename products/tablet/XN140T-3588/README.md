@@ -59,13 +59,13 @@ The front view shows the 14-inch panel with a 1920×1080 resolution, 16:9 aspect
 
 The rear edge provides HDMI out, USB 2.0, USB 3.0, RJ45 with PoE, a 3.5mm earphone jack, a TF slot and the DC power input. Network options include WiFi, Bluetooth, Ethernet, 4G and 5G, and the unit runs on 12V/2A.
 
-![Ports and network interfaces](images/07-ports.jpg)
+![Ports and network interfaces](images/08-ports.jpg)
 
 ### Dimensions and fixing layout
 
 The dimension drawing gives front, rear and side views with the fixing layout. Overall size is 340×204.7×27 mm, and the chassis supports desktop placement or fixing to a wall.
 
-![Dimensions and fixing layout](images/08-dimension.jpg)
+![Dimensions and fixing layout](images/07-dimension.jpg)
 
 ### Desktop placement
 

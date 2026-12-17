@@ -59,13 +59,13 @@ EELLNET XN140T-3588 是一款 14 英寸商用平板电脑，基于 Rockchip RK35
 
 后侧边缘提供 HDMI 输出、USB 2.0、USB 3.0、带 PoE 的 RJ45 网口、3.5mm 耳机插孔、TF 卡槽和 DC 电源输入。网络选项包括 WiFi、蓝牙、以太网、4G 和 5G，整机采用 12V/2A 供电。
 
-![接口与网络](images/07-ports.jpg)
+![接口与网络](images/08-ports.jpg)
 
 ### 尺寸与固定布局
 
 尺寸图给出前视图、后视图、侧视图以及固定孔位布局。整机尺寸为 340×204.7×27 mm，机身支持桌面放置或壁挂固定。
 
-![尺寸与固定布局](images/08-dimension.jpg)
+![尺寸与固定布局](images/07-dimension.jpg)
 
 ### 桌面放置
 
