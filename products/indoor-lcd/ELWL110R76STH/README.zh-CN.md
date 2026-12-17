@@ -107,7 +107,18 @@ ELWL110R76STH 已通过 CE、FCC 和 CCC 认证。也可根据要求安排其他
 
 ## 图片
 
-![ELWL110R76STH 10.95 英寸 L 型平板桌面数字标牌，支持 10 点电容触控](images/03-front.jpg) ![ELWL110R76STH 10.95 英寸 L 型平板桌面数字标牌，支持 10 点电容触控](images/04-front.jpg) ![ELWL110R76STH 10.95 英寸 L 型平板桌面数字标牌，支持 10 点电容触控](images/05-front.jpg) ![ELWL110R76STH 10.95 英寸 L 型平板桌面数字标牌，支持 10 点电容触控](images/06-front.jpg)
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="ELWL110R76STH 10.95 英寸 L 型平板桌面数字标牌，支持 10 点电容触控 - 1"></a></td>
+    <td width="33%" align="center"><a href="images/03-front.jpg"><img src="images/grid/03-front.jpg" width="100%" alt="ELWL110R76STH 10.95 英寸 L 型平板桌面数字标牌，支持 10 点电容触控 - 2"></a></td>
+    <td width="33%" align="center"><a href="images/04-front.jpg"><img src="images/grid/04-front.jpg" width="100%" alt="ELWL110R76STH 10.95 英寸 L 型平板桌面数字标牌，支持 10 点电容触控 - 3"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/05-front.jpg"><img src="images/grid/05-front.jpg" width="100%" alt="ELWL110R76STH 10.95 英寸 L 型平板桌面数字标牌，支持 10 点电容触控 - 4"></a></td>
+    <td width="33%" align="center"><a href="images/06-front.jpg"><img src="images/grid/06-front.jpg" width="100%" alt="ELWL110R76STH 10.95 英寸 L 型平板桌面数字标牌，支持 10 点电容触控 - 5"></a></td>
+    <td width="33%"></td>
+  </tr>
+</table>
 
 ## 联系我们
 

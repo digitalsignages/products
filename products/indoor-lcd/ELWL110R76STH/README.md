@@ -107,7 +107,18 @@ Lead time is about one month in peak season and within 15 business days in off s
 
 ## Gallery
 
-![ELWL110R76STH 10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch](images/03-front.jpg) ![ELWL110R76STH 10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch](images/04-front.jpg) ![ELWL110R76STH 10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch](images/05-front.jpg) ![ELWL110R76STH 10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch](images/06-front.jpg)
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="ELWL110R76STH 10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch - 1"></a></td>
+    <td width="33%" align="center"><a href="images/03-front.jpg"><img src="images/grid/03-front.jpg" width="100%" alt="ELWL110R76STH 10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch - 2"></a></td>
+    <td width="33%" align="center"><a href="images/04-front.jpg"><img src="images/grid/04-front.jpg" width="100%" alt="ELWL110R76STH 10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch - 3"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/05-front.jpg"><img src="images/grid/05-front.jpg" width="100%" alt="ELWL110R76STH 10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch - 4"></a></td>
+    <td width="33%" align="center"><a href="images/06-front.jpg"><img src="images/grid/06-front.jpg" width="100%" alt="ELWL110R76STH 10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch - 5"></a></td>
+    <td width="33%"></td>
+  </tr>
+</table>
 
 ## Contact
 
