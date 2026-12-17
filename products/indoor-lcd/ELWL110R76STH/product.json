@@ -1,0 +1,191 @@
+{
+  "model": "ELWL110R76STH",
+  "brand": "EELLNET",
+  "name": {
+    "en": "ELWL110R76STH 10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch",
+    "zh": "ELWL110R76STH 10.95 英寸 L 型平板桌面数字标牌，支持 10 点电容触控"
+  },
+  "category": {
+    "key": "indoor-lcd",
+    "en": "Indoor LCD Displays",
+    "zh": "室内广告机"
+  },
+  "url": {
+    "en": "https://www.eellnetsignage.com/products/indoor-lcd/lcd-advertising-player-l-shaped-tablet-elwl110r76sth?utm_source=github&utm_medium=referral&utm_campaign=products",
+    "zh": "https://www.eellnetsignage.com/zh/products/indoor-lcd/lcd-advertising-player-l-shaped-tablet-elwl110r76sth?utm_source=github&utm_medium=referral&utm_campaign=products"
+  },
+  "specs": {
+    "en": [
+      {
+        "key": "Screen Size",
+        "value": "10.95 inch"
+      },
+      {
+        "key": "Resolution",
+        "value": "1920*1200"
+      },
+      {
+        "key": "Aspect Ratio",
+        "value": "16:10"
+      },
+      {
+        "key": "Brightness",
+        "value": "280 nits"
+      },
+      {
+        "key": "Contrast Ratio",
+        "value": "1500:1"
+      },
+      {
+        "key": "Viewing Angle",
+        "value": "R/L 80/80, U/D 80/80 °"
+      },
+      {
+        "key": "Touch Type",
+        "value": "Capacitive Touch"
+      },
+      {
+        "key": "Touch Points",
+        "value": "10"
+      },
+      {
+        "key": "Operating System",
+        "value": "Android"
+      },
+      {
+        "key": "CPU",
+        "value": "RK3576S Quad core cortex A72+Quad core cortex A53"
+      },
+      {
+        "key": "Memory (RAM)",
+        "value": "4GB"
+      },
+      {
+        "key": "Storage",
+        "value": "64GB"
+      },
+      {
+        "key": "Network",
+        "value": "WiFi / Bluetooth / Ethernet / PoE"
+      },
+      {
+        "key": "Speakers",
+        "value": "4Ω*2W*2"
+      },
+      {
+        "key": "Interfaces",
+        "value": "TF Slot×1, Earphone 3.5mm×1, USB 3.0×1, USB (serial)×1, RJ45×1, Type-C×1, DC 12V power input"
+      },
+      {
+        "key": "Power Supply",
+        "value": "DC 12V power input; Adapter 12V/1.5A"
+      },
+      {
+        "key": "Dimensions",
+        "value": "257.8×161.8×112.4 mm"
+      },
+      {
+        "key": "Installation",
+        "value": "Desktop"
+      },
+      {
+        "key": "Operating Temperature",
+        "value": "0~40 ℃"
+      },
+      {
+        "key": "Certifications",
+        "value": "CE / FCC / CCC"
+      }
+    ],
+    "zh": [
+      {
+        "key": "屏幕尺寸",
+        "value": "10.95 inch"
+      },
+      {
+        "key": "分辨率",
+        "value": "1920*1200"
+      },
+      {
+        "key": "屏幕比例",
+        "value": "16:10"
+      },
+      {
+        "key": "亮度",
+        "value": "280 nits"
+      },
+      {
+        "key": "对比度",
+        "value": "1500:1"
+      },
+      {
+        "key": "可视角度",
+        "value": "R/L 80/80, U/D 80/80 °"
+      },
+      {
+        "key": "触摸类型",
+        "value": "电容触摸"
+      },
+      {
+        "key": "触摸点数",
+        "value": "10"
+      },
+      {
+        "key": "操作系统",
+        "value": "安卓"
+      },
+      {
+        "key": "处理器",
+        "value": "RK3576S Quad core cortex A72+Quad core cortex A53"
+      },
+      {
+        "key": "内存",
+        "value": "4GB"
+      },
+      {
+        "key": "存储",
+        "value": "64GB"
+      },
+      {
+        "key": "网络",
+        "value": "WiFi / 蓝牙 / 有线网口 / PoE 供电"
+      },
+      {
+        "key": "喇叭",
+        "value": "4Ω*2W*2"
+      },
+      {
+        "key": "接口",
+        "value": "TF Slot×1, Earphone 3.5mm×1, USB 3.0×1, USB (serial)×1, RJ45×1, Type-C×1, DC 12V power input"
+      },
+      {
+        "key": "电源",
+        "value": "DC 12V power input; Adapter 12V/1.5A"
+      },
+      {
+        "key": "整机尺寸",
+        "value": "257.8×161.8×112.4 mm"
+      },
+      {
+        "key": "安装方式",
+        "value": "桌面"
+      },
+      {
+        "key": "工作温度",
+        "value": "0~40 ℃"
+      },
+      {
+        "key": "认证",
+        "value": "CE / FCC / CCC"
+      }
+    ]
+  },
+  "images": [
+    "images/01-front.jpg",
+    "images/02-front.jpg",
+    "images/03-front.jpg",
+    "images/04-front.jpg",
+    "images/05-front.jpg",
+    "images/06-front.jpg"
+  ]
+}
