@@ -61,6 +61,8 @@ The front view shows the indoor LCD advertising display in its desktop frame. Th
 
 The rear port strip carries two USB 2.0 ports, one RJ45 Ethernet port, a 3.5 mm earphone jack, a TF card slot and the DC power input. Power comes from a 12V, 2.5A adapter, and two 3W speakers sit inside the housing for audio content.
 
+![Rear Ports, Audio and Power Input](images/07-ports.jpg)
+
 ### Dimension Drawing: 228.69 × 157.56 × 373.12 mm
 
 The technical drawing shows front, side, rear and base views, so you can plan counter space and cable clearance before ordering. The unit measures 228.69 × 157.56 × 373.12 mm, weighs 1.5 kg and is intended for desktop placement.
@@ -70,6 +72,8 @@ The technical drawing shows front, side, rear and base views, so you can plan co
 ### Capacitive Touch at the Service Point
 
 Visitors tap the capacitive touch screen directly, so a service desk can collect ratings or confirmations on the same 15.6 inch panel that shows the message. The Allwinner A133 board, 2 GB RAM and 16 GB storage run the application behind the touch interface.
+
+![Capacitive Touch at the Service Point](images/08-application.jpg)
 
 ### Counter Promotion in a Café or Store
 
@@ -97,7 +101,18 @@ Each unit carries a 1-year warranty. Please check the packaging before signing; 
 
 ## Gallery
 
-![15.6 Inch Indoor LCD Advertising Display — Android Desktop Digital Signage with Capacitive Touch and PoE](images/03-back.jpg) ![15.6 Inch Indoor LCD Advertising Display — Android Desktop Digital Signage with Capacitive Touch and PoE](images/04-side.jpg)
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="15.6 Inch Indoor LCD Advertising Display — Android Desktop Digital Signage with Capacitive Touch and PoE - 1"></a></td>
+    <td width="33%" align="center"><a href="images/03-back.jpg"><img src="images/grid/03-back.jpg" width="100%" alt="15.6 Inch Indoor LCD Advertising Display — Android Desktop Digital Signage with Capacitive Touch and PoE - 2"></a></td>
+    <td width="33%" align="center"><a href="images/04-side.jpg"><img src="images/grid/04-side.jpg" width="100%" alt="15.6 Inch Indoor LCD Advertising Display — Android Desktop Digital Signage with Capacitive Touch and PoE - 3"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/05-dimension.jpg"><img src="images/grid/05-dimension.jpg" width="100%" alt="15.6 Inch Indoor LCD Advertising Display — Android Desktop Digital Signage with Capacitive Touch and PoE - 4"></a></td>
+    <td width="33%" align="center"><a href="images/06-application.jpg"><img src="images/grid/06-application.jpg" width="100%" alt="15.6 Inch Indoor LCD Advertising Display — Android Desktop Digital Signage with Capacitive Touch and PoE - 5"></a></td>
+    <td width="33%" align="center"><a href="images/07-ports.jpg"><img src="images/grid/07-ports.jpg" width="100%" alt="15.6 Inch Indoor LCD Advertising Display — Android Desktop Digital Signage with Capacitive Touch and PoE - 6"></a></td>
+  </tr>
+</table>
 
 ## Contact
 

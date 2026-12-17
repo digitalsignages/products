@@ -63,7 +63,7 @@ The front view shows the 16:9 IPS panel with 1920*1080 resolution, 250 nits brig
 
 The angled rear view shows the connection ports behind the back cover: HDMI×1, USB 3.0×1, USB 2.0×1, RJ45×1, a 3.5mm earphone jack, a TF slot and the DC power input. Power is supplied by a 12V 2.5A adapter, two 3W speakers are built in, and network options cover WiFi, Bluetooth and Ethernet. The Android platform runs on a 64bit Quad core Cortex A55, 1.8G, RK3566 processor with 2GB/4GB memory and 16GB/32GB storage.
 
-![Connectivity, audio and processing](images/07-ports.jpg)
+![Connectivity, audio and processing](images/11-ports.jpg)
 
 ### Rear layout and mounting points
 
@@ -81,7 +81,7 @@ The dimension drawing shows the front, side and rear outlines with the mounting 
 
 At a cafe service point, the screen shows an ordering interface that customers operate directly by touch. The Android platform, 2GB/4GB memory and 16GB/32GB storage leave room for a dedicated ordering or promotional application, and WiFi, Bluetooth or Ethernet can link the unit to the site's own content system.
 
-![Touch display at a service point](images/08-application.jpg)
+![Touch display at a service point](images/07-application.jpg)
 
 ## FAQ
 
@@ -111,7 +111,28 @@ Devices are packed to international shipping standards with shock-absorbing mate
 
 ## Gallery
 
-![15.6 Inch Wall Mounted LCD Advertising Player with 10-Point Capacitive Touch and Android](images/04-back.jpg) ![15.6 Inch Wall Mounted LCD Advertising Player with 10-Point Capacitive Touch and Android](images/05-side.jpg)
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="15.6 Inch Wall Mounted LCD Advertising Player with 10-Point Capacitive Touch and Android - 1"></a></td>
+    <td width="33%" align="center"><a href="images/03-back.jpg"><img src="images/grid/03-back.jpg" width="100%" alt="15.6 Inch Wall Mounted LCD Advertising Player with 10-Point Capacitive Touch and Android - 2"></a></td>
+    <td width="33%" align="center"><a href="images/04-back.jpg"><img src="images/grid/04-back.jpg" width="100%" alt="15.6 Inch Wall Mounted LCD Advertising Player with 10-Point Capacitive Touch and Android - 3"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/05-side.jpg"><img src="images/grid/05-side.jpg" width="100%" alt="15.6 Inch Wall Mounted LCD Advertising Player with 10-Point Capacitive Touch and Android - 4"></a></td>
+    <td width="33%" align="center"><a href="images/06-dimension.jpg"><img src="images/grid/06-dimension.jpg" width="100%" alt="15.6 Inch Wall Mounted LCD Advertising Player with 10-Point Capacitive Touch and Android - 5"></a></td>
+    <td width="33%" align="center"><a href="images/07-application.jpg"><img src="images/grid/07-application.jpg" width="100%" alt="15.6 Inch Wall Mounted LCD Advertising Player with 10-Point Capacitive Touch and Android - 6"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/08-application.jpg"><img src="images/grid/08-application.jpg" width="100%" alt="15.6 Inch Wall Mounted LCD Advertising Player with 10-Point Capacitive Touch and Android - 7"></a></td>
+    <td width="33%" align="center"><a href="images/09-application.jpg"><img src="images/grid/09-application.jpg" width="100%" alt="15.6 Inch Wall Mounted LCD Advertising Player with 10-Point Capacitive Touch and Android - 8"></a></td>
+    <td width="33%" align="center"><a href="images/10-application.jpg"><img src="images/grid/10-application.jpg" width="100%" alt="15.6 Inch Wall Mounted LCD Advertising Player with 10-Point Capacitive Touch and Android - 9"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/11-ports.jpg"><img src="images/grid/11-ports.jpg" width="100%" alt="15.6 Inch Wall Mounted LCD Advertising Player with 10-Point Capacitive Touch and Android - 10"></a></td>
+    <td width="33%"></td>
+    <td width="33%"></td>
+  </tr>
+</table>
 
 ## Contact
 

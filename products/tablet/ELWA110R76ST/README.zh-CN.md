@@ -54,31 +54,31 @@ EELLNET ELWA110R76ST 是一款 10.95 英寸安卓商用平板，适用于零售�
 
 前屏可同时显示会议室预约卡片与应用快捷方式，让员工在一处即可查看房间状态并打开日常使用的工具。界面呈现在 10.95 英寸 1920*1200 面板上，10 点电容触摸层使导航操作保持灵敏顺畅。
 
-![办公仪表盘：预约卡片与应用快捷方式](images/Black/03-front.jpg)
+![办公仪表盘：预约卡片与应用快捷方式](images/Black/10-front.jpg)
 
 ### 房间预约状态，一眼可见
 
 同一硬件可运行房间预约状态屏，显示房间空闲或使用中，让到达会议室的人立即知道能否使用。四边 80/80 度可视角度确保从侧面观看时状态仍然清晰可读。
 
-![房间预约状态，一眼可见](images/Black/07-side.jpg)
+![房间预约状态，一眼可见](images/Black/11-side.jpg)
 
 ### 接口集中在同一侧边缘
 
 边缘视图展示电源输入、USB、音频和以太网接口以及安装孔位。完整接口配置为 TF×1、3.5mm 耳机×1、USB 3.0 host×1、USB（串口 TTL）×1、RJ45×1、Type-C×1（OTG）及 DC 12V 电源输入，随附 12V/2A 适配器；网络方面支持 WiFi、蓝牙、以太网和 PoE。
 
-![接口集中在同一侧边缘](images/Black/08-ports.jpg)
+![接口集中在同一侧边缘](images/Black/06-ports.jpg)
 
 ### 背板、安装孔位与散热孔
 
 背视图展示带有安装孔位、中央接口区域和侧面散热孔的背板。这些安装点是实现壁挂安装的基础，散热孔则在 0~40 ℃ 工作温度范围内帮助散热。
 
-![背板、安装孔位与散热孔](images/Black/09-back.jpg)
+![背板、安装孔位与散热孔](images/Black/12-back.jpg)
 
 ### 尺寸信息，便于安装规划
 
 技术图纸包含正视图、侧视图、背视图和接口视图，整体尺寸为 260.3×171.45×22.25 mm。集成商可在确定布局前，将 16:10 的占地面积和 22.25 mm 的厚度与预留空间进行比对。
 
-![尺寸信息，便于安装规划](images/10-dimension.jpg)
+![尺寸信息，便于安装规划](images/13-dimension.jpg)
 
 ## 常见问题
 
@@ -108,7 +108,23 @@ ELWA110R76ST 采用 10.95 英寸面板，分辨率为 1920*1200，比例 16:10�
 
 ## 图片
 
-![ELWA110R76ST 10.95 英寸安卓商用平板，支持 PoE、4GB+64GB 及 RGB LED 指示灯](images/Black/02-front.jpg) ![ELWA110R76ST 10.95 英寸安卓商用平板，支持 PoE、4GB+64GB 及 RGB LED 指示灯](images/White/04-front.jpg) ![ELWA110R76ST 10.95 英寸安卓商用平板，支持 PoE、4GB+64GB 及 RGB LED 指示灯](images/White/05-front.jpg) ![ELWA110R76ST 10.95 英寸安卓商用平板，支持 PoE、4GB+64GB 及 RGB LED 指示灯](images/White/06-front.jpg)
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="images/White/02-front.jpg"><img src="images/grid/White/02-front.jpg" width="100%" alt="ELWA110R76ST 10.95 英寸安卓商用平板，支持 PoE、4GB+64GB 及 RGB LED 指示灯 - 1"></a></td>
+    <td width="33%" align="center"><a href="images/Black/03-back.jpg"><img src="images/grid/Black/03-back.jpg" width="100%" alt="ELWA110R76ST 10.95 英寸安卓商用平板，支持 PoE、4GB+64GB 及 RGB LED 指示灯 - 2"></a></td>
+    <td width="33%" align="center"><a href="images/White/04-back.jpg"><img src="images/grid/White/04-back.jpg" width="100%" alt="ELWA110R76ST 10.95 英寸安卓商用平板，支持 PoE、4GB+64GB 及 RGB LED 指示灯 - 3"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/Black/05-side.jpg"><img src="images/grid/Black/05-side.jpg" width="100%" alt="ELWA110R76ST 10.95 英寸安卓商用平板，支持 PoE、4GB+64GB 及 RGB LED 指示灯 - 4"></a></td>
+    <td width="33%" align="center"><a href="images/Black/06-ports.jpg"><img src="images/grid/Black/06-ports.jpg" width="100%" alt="ELWA110R76ST 10.95 英寸安卓商用平板，支持 PoE、4GB+64GB 及 RGB LED 指示灯 - 5"></a></td>
+    <td width="33%" align="center"><a href="images/White/07-ports.jpg"><img src="images/grid/White/07-ports.jpg" width="100%" alt="ELWA110R76ST 10.95 英寸安卓商用平板，支持 PoE、4GB+64GB 及 RGB LED 指示灯 - 6"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/Black/08-other.jpg"><img src="images/grid/Black/08-other.jpg" width="100%" alt="ELWA110R76ST 10.95 英寸安卓商用平板，支持 PoE、4GB+64GB 及 RGB LED 指示灯 - 7"></a></td>
+    <td width="33%" align="center"><a href="images/White/09-other.jpg"><img src="images/grid/White/09-other.jpg" width="100%" alt="ELWA110R76ST 10.95 英寸安卓商用平板，支持 PoE、4GB+64GB 及 RGB LED 指示灯 - 8"></a></td>
+    <td width="33%"></td>
+  </tr>
+</table>
 
 ## 联系我们
 

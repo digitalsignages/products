@@ -53,31 +53,31 @@ The EELLNET ELWF110R76ST is a 10.95 inch Android commercial tablet with a 1920*1
 
 This close-up shows the bottom connector bay: RJ45 network port, USB 3.0 host, USB for serial (TTL Level), Type-C, earphone jack, TF slot and the DC 12V power jack. The unit runs from DC 12V input with a 12V/1.5A adapter, and PoE is listed among the network options alongside WiFi and Bluetooth, so you can plan power and data around the cabling a site already has. The serial port in TTL level is useful when the tablet must talk to peripheral devices alongside a standard USB connection.
 
-![Bottom port bay: network, USB, serial and power](images/07-ports.jpg)
+![Bottom port bay: network, USB, serial and power](images/12-ports.jpg)
 
 ### Dimensions and panel specifications
 
 The technical dimension drawing covers front, side and rear views and gives an overall size of 258.2×169.45×20.25 mm. The 10.95 inch panel is specified at 1920*1200 resolution with a 16:10 aspect ratio, 280 nits brightness, a 1500:1 contrast ratio and viewing angles of R/L 80/80, U/D 80/80 °. The 10-point capacitive touch layer works with the 16:10 layout, which leaves room for a list beside a main content area.
 
-![Dimensions and panel specifications](images/08-dimension.jpg)
+![Dimensions and panel specifications](images/13-dimension.jpg)
 
 ### Rear panel: mounting holes and ventilation
 
 The rear three-quarter view shows the black back panel with its ventilation grille and mounting holes. Installation is listed as bracket fixing or desktop placement, so the same tablet can be fitted to a fixed bracket or set on a desk or shelf without changing model. The ventilation openings are part of the thermal layout, and the declared operating temperature range is 0~40 ℃; each unit is also aged under a stress test of more than 4 hours before shipment.
 
-![Rear panel: mounting holes and ventilation](images/04-back.jpg)
+![Rear panel: mounting holes and ventilation](images/14-back.jpg)
 
 ### Three-quarter front view with a food ordering page
 
 Shown here is a three-quarter front view of the unit showing a food ordering page, one of the retail tasks the tablet covers. Customers select on screen through the 10-point capacitive touch panel, and the 4Ω*2W*2 speakers can be used for related audio. The 280 nits brightness, 1500:1 contrast and 80/80 viewing angles on both axes are the figures to check when the screen has to be read from a slight angle on a shelf or desk.
 
-![Three-quarter front view with a food ordering page](images/09-side.jpg)
+![Three-quarter front view with a food ordering page](images/15-side.jpg)
 
 ### Straight-on front view: promotional layout in two zones
 
 The straight-on front view shows a promotional page laid out in two content zones side by side, which is how many retail and campus notices are arranged. Content is held locally on the 64GB storage and run on Android with 4GB RAM and the RK3576S processor, while WiFi, Ethernet or PoE connectivity ties the unit into the site network. A 1920*1200 resolution on a 10.95 inch panel keeps small text and price figures legible at close viewing distance.
 
-![Straight-on front view: promotional layout in two zones](images/02-front.jpg)
+![Straight-on front view: promotional layout in two zones](images/16-front.jpg)
 
 ## FAQ
 
@@ -107,7 +107,28 @@ Power is DC 12V input with a 12V/1.5A adapter. Connectivity includes WiFi, Bluet
 
 ## Gallery
 
-![ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE](images/03-front.jpg) ![ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE](images/05-back.jpg) ![ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE](images/06-back.jpg)
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 1"></a></td>
+    <td width="33%" align="center"><a href="images/03-back.jpg"><img src="images/grid/03-back.jpg" width="100%" alt="ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 2"></a></td>
+    <td width="33%" align="center"><a href="images/04-back.jpg"><img src="images/grid/04-back.jpg" width="100%" alt="ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 3"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/05-back.jpg"><img src="images/grid/05-back.jpg" width="100%" alt="ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 4"></a></td>
+    <td width="33%" align="center"><a href="images/06-back.jpg"><img src="images/grid/06-back.jpg" width="100%" alt="ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 5"></a></td>
+    <td width="33%" align="center"><a href="images/07-back.jpg"><img src="images/grid/07-back.jpg" width="100%" alt="ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 6"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/08-side.jpg"><img src="images/grid/08-side.jpg" width="100%" alt="ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 7"></a></td>
+    <td width="33%" align="center"><a href="images/09-side.jpg"><img src="images/grid/09-side.jpg" width="100%" alt="ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 8"></a></td>
+    <td width="33%" align="center"><a href="images/10-side.jpg"><img src="images/grid/10-side.jpg" width="100%" alt="ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 9"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/11-other.jpg"><img src="images/grid/11-other.jpg" width="100%" alt="ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 10"></a></td>
+    <td width="33%"></td>
+    <td width="33%"></td>
+  </tr>
+</table>
 
 ## Contact
 

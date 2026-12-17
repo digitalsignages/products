@@ -61,6 +61,8 @@ EELLNET HYY-TA1533L 是一款 15.6 英寸室内液晶广告显示屏，作为紧
 
 后置接口区配有 2 个 USB 2.0 端口、1 个 RJ45 以太网端口、1 个 3.5 mm 耳机插孔、1 个 TF 卡槽和 DC 电源输入。设备由 12V、2.5A 适配器供电，外壳内部设有 2 个 3W 扬声器，用于音频内容。
 
+![后置接口、音频和电源输入](images/07-ports.jpg)
+
 ### 尺寸图：228.69 × 157.56 × 373.12 mm
 
 技术图纸展示前视图、侧视图、后视图和底座视图，便于您在订购前规划柜台空间和线缆间隙。设备尺寸为 228.69 × 157.56 × 373.12 mm，重量 1.5 kg，适用于桌面放置。
@@ -70,6 +72,8 @@ EELLNET HYY-TA1533L 是一款 15.6 英寸室内液晶广告显示屏，作为紧
 ### 服务点电容触控
 
 访客可直接点击电容触控屏，因此服务台可在显示信息的同一块 15.6 英寸面板上收集评分或确认信息。Allwinner A133 主板、2 GB RAM 和 16 GB 存储运行触控界面背后的应用。
+
+![服务点电容触控](images/08-application.jpg)
 
 ### 咖啡馆或商店的柜台促销
 
@@ -97,7 +101,18 @@ OEM/ODM 订单 1 台起订。可在主板、芯片、存储、内存、触控和
 
 ## 图片
 
-![15.6 英寸室内液晶广告显示屏 — 支持电容触控和 PoE 的 Android 桌面数字标牌](images/03-back.jpg) ![15.6 英寸室内液晶广告显示屏 — 支持电容触控和 PoE 的 Android 桌面数字标牌](images/04-side.jpg)
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="15.6 英寸室内液晶广告显示屏 — 支持电容触控和 PoE 的 Android 桌面数字标牌 - 1"></a></td>
+    <td width="33%" align="center"><a href="images/03-back.jpg"><img src="images/grid/03-back.jpg" width="100%" alt="15.6 英寸室内液晶广告显示屏 — 支持电容触控和 PoE 的 Android 桌面数字标牌 - 2"></a></td>
+    <td width="33%" align="center"><a href="images/04-side.jpg"><img src="images/grid/04-side.jpg" width="100%" alt="15.6 英寸室内液晶广告显示屏 — 支持电容触控和 PoE 的 Android 桌面数字标牌 - 3"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/05-dimension.jpg"><img src="images/grid/05-dimension.jpg" width="100%" alt="15.6 英寸室内液晶广告显示屏 — 支持电容触控和 PoE 的 Android 桌面数字标牌 - 4"></a></td>
+    <td width="33%" align="center"><a href="images/06-application.jpg"><img src="images/grid/06-application.jpg" width="100%" alt="15.6 英寸室内液晶广告显示屏 — 支持电容触控和 PoE 的 Android 桌面数字标牌 - 5"></a></td>
+    <td width="33%" align="center"><a href="images/07-ports.jpg"><img src="images/grid/07-ports.jpg" width="100%" alt="15.6 英寸室内液晶广告显示屏 — 支持电容触控和 PoE 的 Android 桌面数字标牌 - 6"></a></td>
+  </tr>
+</table>
 
 ## 联系我们
 

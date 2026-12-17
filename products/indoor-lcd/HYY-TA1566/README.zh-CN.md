@@ -63,7 +63,7 @@ EELLNET HYY-TA1566 是一款 15.6 英寸壁挂式 LCD 广告机，采用 IPS 面
 
 斜后方视图展示了后盖后面的连接端口：HDMI×1、USB 3.0×1、USB 2.0×1、RJ45×1、3.5mm 耳机插孔、TF 卡槽和 DC 电源输入。电源由 12V 2.5A 适配器供电，内置两个 3W 扬声器，网络选项包括 WiFi、蓝牙和以太网。Android 平台运行于 64 位四核 Cortex A55、1.8G、RK3566 处理器，配备 2GB/4GB 内存和 16GB/32GB 存储。
 
-![连接、音频与处理](images/07-ports.jpg)
+![连接、音频与处理](images/11-ports.jpg)
 
 ### 背部布局与安装孔位
 
@@ -81,7 +81,7 @@ EELLNET HYY-TA1566 是一款 15.6 英寸壁挂式 LCD 广告机，采用 IPS 面
 
 在咖啡厅服务点，屏幕显示顾客可直接触摸操作的点餐界面。Android 平台、2GB/4GB 内存和 16GB/32GB 存储为专用点餐或促销应用留出空间，WiFi、蓝牙或以太网可将设备连接到门店自有内容系统。
 
-![服务点的触摸显示屏](images/08-application.jpg)
+![服务点的触摸显示屏](images/07-application.jpg)
 
 ## 常见问题
 
@@ -111,7 +111,28 @@ HYY-TA1566 已取得 CE 认证。对于定制项目，公司也可应要求支�
 
 ## 图片
 
-![15.6 英寸壁挂式 LCD 广告机，支持 10 点电容触摸和 Android](images/04-back.jpg) ![15.6 英寸壁挂式 LCD 广告机，支持 10 点电容触摸和 Android](images/05-side.jpg)
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="15.6 英寸壁挂式 LCD 广告机，支持 10 点电容触摸和 Android - 1"></a></td>
+    <td width="33%" align="center"><a href="images/03-back.jpg"><img src="images/grid/03-back.jpg" width="100%" alt="15.6 英寸壁挂式 LCD 广告机，支持 10 点电容触摸和 Android - 2"></a></td>
+    <td width="33%" align="center"><a href="images/04-back.jpg"><img src="images/grid/04-back.jpg" width="100%" alt="15.6 英寸壁挂式 LCD 广告机，支持 10 点电容触摸和 Android - 3"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/05-side.jpg"><img src="images/grid/05-side.jpg" width="100%" alt="15.6 英寸壁挂式 LCD 广告机，支持 10 点电容触摸和 Android - 4"></a></td>
+    <td width="33%" align="center"><a href="images/06-dimension.jpg"><img src="images/grid/06-dimension.jpg" width="100%" alt="15.6 英寸壁挂式 LCD 广告机，支持 10 点电容触摸和 Android - 5"></a></td>
+    <td width="33%" align="center"><a href="images/07-application.jpg"><img src="images/grid/07-application.jpg" width="100%" alt="15.6 英寸壁挂式 LCD 广告机，支持 10 点电容触摸和 Android - 6"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/08-application.jpg"><img src="images/grid/08-application.jpg" width="100%" alt="15.6 英寸壁挂式 LCD 广告机，支持 10 点电容触摸和 Android - 7"></a></td>
+    <td width="33%" align="center"><a href="images/09-application.jpg"><img src="images/grid/09-application.jpg" width="100%" alt="15.6 英寸壁挂式 LCD 广告机，支持 10 点电容触摸和 Android - 8"></a></td>
+    <td width="33%" align="center"><a href="images/10-application.jpg"><img src="images/grid/10-application.jpg" width="100%" alt="15.6 英寸壁挂式 LCD 广告机，支持 10 点电容触摸和 Android - 9"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/11-ports.jpg"><img src="images/grid/11-ports.jpg" width="100%" alt="15.6 英寸壁挂式 LCD 广告机，支持 10 点电容触摸和 Android - 10"></a></td>
+    <td width="33%"></td>
+    <td width="33%"></td>
+  </tr>
+</table>
 
 ## 联系我们
 

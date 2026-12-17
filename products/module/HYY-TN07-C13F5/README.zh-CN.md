@@ -88,6 +88,19 @@ HYY-TN07-C13F5 是一款 7 英寸 LCD 触摸显示模组，采用 1024*600 IPS �
 
 OEM / ODM 定制涵盖主板、芯片、存储、内存、触摸和扬声器等硬件，以及外壳颜色和尺寸、包装和客户 Logo。软件及开机 Logo 方案可与我们的工程团队沟通；每台设备在出货前均使用专用测试应用进行测试，并经过 4 小时以上的老化测试。
 
+## 图片
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="images/02-back.jpg"><img src="images/grid/02-back.jpg" width="100%" alt="7 英寸 LCD 触摸显示模组 — 1024*600 IPS 面板，支持 5 点电容触摸 - 1"></a></td>
+    <td width="50%" align="center"><a href="images/03-side.jpg"><img src="images/grid/03-side.jpg" width="100%" alt="7 英寸 LCD 触摸显示模组 — 1024*600 IPS 面板，支持 5 点电容触摸 - 2"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="images/04-dimension.jpg"><img src="images/grid/04-dimension.jpg" width="100%" alt="7 英寸 LCD 触摸显示模组 — 1024*600 IPS 面板，支持 5 点电容触摸 - 3"></a></td>
+    <td width="50%" align="center"><a href="images/05-ports.jpg"><img src="images/grid/05-ports.jpg" width="100%" alt="7 英寸 LCD 触摸显示模组 — 1024*600 IPS 面板，支持 5 点电容触摸 - 4"></a></td>
+  </tr>
+</table>
+
 ## 联系我们
 
 - **邮箱**: [info@eellnet.com](mailto:info@eellnet.com)

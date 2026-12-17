@@ -190,10 +190,17 @@
   },
   "images": [
     "images/Black/01-front.jpg",
-    "images/Black/02-front.jpg",
-    "images/Black/03-front.jpg",
-    "images/White/04-front.jpg",
-    "images/White/05-front.jpg",
-    "images/White/06-front.jpg"
+    "images/White/02-front.jpg",
+    "images/Black/03-back.jpg",
+    "images/White/04-back.jpg",
+    "images/Black/05-side.jpg",
+    "images/Black/06-ports.jpg",
+    "images/White/07-ports.jpg",
+    "images/Black/08-other.jpg",
+    "images/White/09-other.jpg",
+    "images/Black/10-front.jpg",
+    "images/Black/11-side.jpg",
+    "images/Black/12-back.jpg",
+    "images/13-dimension.jpg"
   ]
 }

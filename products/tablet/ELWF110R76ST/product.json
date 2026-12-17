@@ -183,9 +183,19 @@
   "images": [
     "images/01-front.jpg",
     "images/02-front.jpg",
-    "images/03-front.jpg",
+    "images/03-back.jpg",
     "images/04-back.jpg",
     "images/05-back.jpg",
-    "images/06-back.jpg"
+    "images/06-back.jpg",
+    "images/07-back.jpg",
+    "images/08-side.jpg",
+    "images/09-side.jpg",
+    "images/10-side.jpg",
+    "images/11-other.jpg",
+    "images/12-ports.jpg",
+    "images/13-dimension.jpg",
+    "images/14-back.jpg",
+    "images/15-side.jpg",
+    "images/16-front.jpg"
   ]
 }

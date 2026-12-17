@@ -88,6 +88,19 @@ Sample orders start from 1 unit so you can verify quality before a bulk order. L
 
 OEM / ODM customization covers hardware such as mainboard, chip, storage, memory, touch and speaker, enclosure colour and size, plus packing and customer logo. Software and boot logo options can be discussed with our engineering team, and each unit is tested with a dedicated test app and stress-aged for more than 4 hours before shipment.
 
+## Gallery
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="images/02-back.jpg"><img src="images/grid/02-back.jpg" width="100%" alt="7 inch LCD Touch Display Module — 1024*600 IPS Panel with 5-Point Capacitive Touch - 1"></a></td>
+    <td width="50%" align="center"><a href="images/03-side.jpg"><img src="images/grid/03-side.jpg" width="100%" alt="7 inch LCD Touch Display Module — 1024*600 IPS Panel with 5-Point Capacitive Touch - 2"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="images/04-dimension.jpg"><img src="images/grid/04-dimension.jpg" width="100%" alt="7 inch LCD Touch Display Module — 1024*600 IPS Panel with 5-Point Capacitive Touch - 3"></a></td>
+    <td width="50%" align="center"><a href="images/05-ports.jpg"><img src="images/grid/05-ports.jpg" width="100%" alt="7 inch LCD Touch Display Module — 1024*600 IPS Panel with 5-Point Capacitive Touch - 4"></a></td>
+  </tr>
+</table>
+
 ## Contact
 
 - **Email**: [info@eellnet.com](mailto:info@eellnet.com)

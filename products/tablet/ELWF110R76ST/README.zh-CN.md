@@ -53,31 +53,31 @@ EELLNET ELWF110R76ST 是一款 10.95 英寸 Android 商用平板，配备 1920*1
 
 本特写展示底部接口仓：RJ45 网口、USB 3.0 主机接口、用于串口的 USB（TTL Level）、Type-C、耳机插孔、TF 卡槽以及 DC 12V 电源插孔。设备采用 DC 12V 输入，配 12V/1.5A 适配器；网络选项除 WiFi 和蓝牙外还包括 PoE，便于根据现场已有布线规划供电与数据传输。TTL 电平串口在需要与标准 USB 连接并行的外设通信时非常实用。
 
-![底部接口仓：网络、USB、串口与电源](images/07-ports.jpg)
+![底部接口仓：网络、USB、串口与电源](images/12-ports.jpg)
 
 ### 尺寸与面板规格
 
 技术尺寸图包含正视图、侧视图和后视图，整机尺寸为 258.2×169.45×20.25 mm。10.95 英寸面板规格为 1920*1200 分辨率、16:10 宽高比、280 尼特亮度、1500:1 对比度，视角为 R/L 80/80、U/D 80/80 °。10 点电容触控层与 16:10 版式配合，可在主内容区旁留出列表空间。
 
-![尺寸与面板规格](images/08-dimension.jpg)
+![尺寸与面板规格](images/13-dimension.jpg)
 
 ### 背板：安装孔与散热
 
 后侧 45° 视图展示黑色背板及其散热格栅和安装孔。安装方式为支架固定或桌面放置，因此同一款平板既可安装在固定支架上，也可直接放在桌面或货架上，无需更换型号。散热开孔是散热设计的一部分，标称工作温度范围为 0~40 ℃；每台设备出货前还会经过 4 小时以上的压力老化测试。
 
-![背板：安装孔与散热](images/04-back.jpg)
+![背板：安装孔与散热](images/14-back.jpg)
 
 ### 正面 45° 视图（点餐页面）
 
 此处为设备正面 45° 视图，画面显示点餐页面，这是该平板覆盖的零售应用之一。顾客通过 10 点电容触摸屏在屏幕上点选，4Ω*2W*2 扬声器可用于相关音频播放。280 尼特亮度、1500:1 对比度以及两个方向均为 80/80 的视角，是屏幕在货架或桌面上需要从略微倾斜角度观看时应核对的指标。
 
-![正面 45° 视图（点餐页面）](images/09-side.jpg)
+![正面 45° 视图（点餐页面）](images/15-side.jpg)
 
 ### 正视图：双区促销排版
 
 正视图显示一个分为左右两个内容区的促销页面，这也是许多零售和校园公告的常见排版方式。内容存储在本地 64GB 存储中，运行于 Android 系统，配备 4GB 内存和 RK3576S 处理器；通过 WiFi、以太网或 PoE 接入现场网络。10.95 英寸面板上的 1920*1200 分辨率可确保小字号文字和价格数字在近距离观看时清晰可读。
 
-![正视图：双区促销排版](images/02-front.jpg)
+![正视图：双区促销排版](images/16-front.jpg)
 
 ## 常见问题
 
@@ -107,7 +107,28 @@ ELWF110R76ST 已通过 CE / FCC / CCC。也可为您的市场安排产品认证�
 
 ## 图片
 
-![ELWF110R76ST 10.95 英寸 Android 商用平板，10 点电容触控，支持 PoE](images/03-front.jpg) ![ELWF110R76ST 10.95 英寸 Android 商用平板，10 点电容触控，支持 PoE](images/05-back.jpg) ![ELWF110R76ST 10.95 英寸 Android 商用平板，10 点电容触控，支持 PoE](images/06-back.jpg)
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="ELWF110R76ST 10.95 英寸 Android 商用平板，10 点电容触控，支持 PoE - 1"></a></td>
+    <td width="33%" align="center"><a href="images/03-back.jpg"><img src="images/grid/03-back.jpg" width="100%" alt="ELWF110R76ST 10.95 英寸 Android 商用平板，10 点电容触控，支持 PoE - 2"></a></td>
+    <td width="33%" align="center"><a href="images/04-back.jpg"><img src="images/grid/04-back.jpg" width="100%" alt="ELWF110R76ST 10.95 英寸 Android 商用平板，10 点电容触控，支持 PoE - 3"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/05-back.jpg"><img src="images/grid/05-back.jpg" width="100%" alt="ELWF110R76ST 10.95 英寸 Android 商用平板，10 点电容触控，支持 PoE - 4"></a></td>
+    <td width="33%" align="center"><a href="images/06-back.jpg"><img src="images/grid/06-back.jpg" width="100%" alt="ELWF110R76ST 10.95 英寸 Android 商用平板，10 点电容触控，支持 PoE - 5"></a></td>
+    <td width="33%" align="center"><a href="images/07-back.jpg"><img src="images/grid/07-back.jpg" width="100%" alt="ELWF110R76ST 10.95 英寸 Android 商用平板，10 点电容触控，支持 PoE - 6"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/08-side.jpg"><img src="images/grid/08-side.jpg" width="100%" alt="ELWF110R76ST 10.95 英寸 Android 商用平板，10 点电容触控，支持 PoE - 7"></a></td>
+    <td width="33%" align="center"><a href="images/09-side.jpg"><img src="images/grid/09-side.jpg" width="100%" alt="ELWF110R76ST 10.95 英寸 Android 商用平板，10 点电容触控，支持 PoE - 8"></a></td>
+    <td width="33%" align="center"><a href="images/10-side.jpg"><img src="images/grid/10-side.jpg" width="100%" alt="ELWF110R76ST 10.95 英寸 Android 商用平板，10 点电容触控，支持 PoE - 9"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/11-other.jpg"><img src="images/grid/11-other.jpg" width="100%" alt="ELWF110R76ST 10.95 英寸 Android 商用平板，10 点电容触控，支持 PoE - 10"></a></td>
+    <td width="33%"></td>
+    <td width="33%"></td>
+  </tr>
+</table>
 
 ## 联系我们
 

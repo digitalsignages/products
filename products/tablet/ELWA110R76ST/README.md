@@ -54,31 +54,31 @@ The EELLNET ELWA110R76ST is a 10.95 inch Android commercial tablet for meeting r
 
 The front screen can show a meeting room booking tile alongside app shortcuts, giving staff one place to check room status and reach the tools they use daily. The layout is displayed on the 10.95 inch 1920*1200 panel, and the 10-point capacitive touch layer keeps navigation responsive.
 
-![Office dashboard with booking and app tiles](images/Black/03-front.jpg)
+![Office dashboard with booking and app tiles](images/Black/10-front.jpg)
 
 ### Room booking status seen at a glance
 
 The same hardware runs room booking status screens that show whether a room is free or in use, so people arriving at a meeting room know immediately whether to take it. Viewing angles of 80/80 degrees on all sides keep the status readable when the tablet is viewed from an angle.
 
-![Room booking status seen at a glance](images/Black/07-side.jpg)
+![Room booking status seen at a glance](images/Black/11-side.jpg)
 
 ### Ports arranged along one edge
 
 The edge view shows the power input, USB, audio and Ethernet ports next to the mounting holes. The full interface set is TF×1, 3.5mm earphone×1, USB 3.0 host×1, USB (serial TTL)×1, RJ45×1, Type-C×1 (OTG) and DC 12V power input, with a 12V/2A adapter, plus WiFi, Bluetooth, Ethernet and PoE for networking.
 
-![Ports arranged along one edge](images/Black/08-ports.jpg)
+![Ports arranged along one edge](images/Black/06-ports.jpg)
 
 ### Rear panel, mounting points and ventilation
 
 The rear view shows the back panel with its mounting holes, central connector area and side ventilation openings. These mounting points are what make wall installation possible, while the vents support heat removal within the 0~40 ℃ operating temperature range.
 
-![Rear panel, mounting points and ventilation](images/Black/09-back.jpg)
+![Rear panel, mounting points and ventilation](images/Black/12-back.jpg)
 
 ### Dimensions for installation planning
 
 The technical drawing covers front, side, back and port views with overall dimensions of 260.3×171.45×22.25 mm. Integrators can compare the 16:10 footprint and the 22.25 mm depth against the space reserved for the unit before committing to a layout.
 
-![Dimensions for installation planning](images/10-dimension.jpg)
+![Dimensions for installation planning](images/13-dimension.jpg)
 
 ## FAQ
 
@@ -108,7 +108,23 @@ Lead time is about one month in peak season and within 15 working days in off-se
 
 ## Gallery
 
-![ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light](images/Black/02-front.jpg) ![ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light](images/White/04-front.jpg) ![ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light](images/White/05-front.jpg) ![ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light](images/White/06-front.jpg)
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="images/White/02-front.jpg"><img src="images/grid/White/02-front.jpg" width="100%" alt="ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 1"></a></td>
+    <td width="33%" align="center"><a href="images/Black/03-back.jpg"><img src="images/grid/Black/03-back.jpg" width="100%" alt="ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 2"></a></td>
+    <td width="33%" align="center"><a href="images/White/04-back.jpg"><img src="images/grid/White/04-back.jpg" width="100%" alt="ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 3"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/Black/05-side.jpg"><img src="images/grid/Black/05-side.jpg" width="100%" alt="ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 4"></a></td>
+    <td width="33%" align="center"><a href="images/Black/06-ports.jpg"><img src="images/grid/Black/06-ports.jpg" width="100%" alt="ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 5"></a></td>
+    <td width="33%" align="center"><a href="images/White/07-ports.jpg"><img src="images/grid/White/07-ports.jpg" width="100%" alt="ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 6"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/Black/08-other.jpg"><img src="images/grid/Black/08-other.jpg" width="100%" alt="ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 7"></a></td>
+    <td width="33%" align="center"><a href="images/White/09-other.jpg"><img src="images/grid/White/09-other.jpg" width="100%" alt="ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 8"></a></td>
+    <td width="33%"></td>
+  </tr>
+</table>
 
 ## Contact
 
