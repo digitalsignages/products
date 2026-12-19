@@ -1,8 +1,8 @@
-# ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light
+# 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light
 
 > Model: **ELWA110R76ST** · Brand: EELLNET · [View on the official website](https://www.eellnetsignage.com/products/tablet/elwa110r76st-commercial-tablet?utm_source=github&utm_medium=referral&utm_campaign=products)
 
-![ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light](images/Black/01-front.jpg)
+![10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light](images/Black/01-front.jpg)
 
 The EELLNET ELWA110R76ST is a 10.95 inch Android commercial tablet for meeting room booking and information display in retail and corporate environments. It pairs a 1920*1200 capacitive touch panel with an RK3576S processor, 4GB RAM and 64GB storage, and offers WiFi, Bluetooth, Ethernet and PoE connectivity. Black and white versions share the same specifications.
 
@@ -110,18 +110,18 @@ Lead time is about one month in peak season and within 15 working days in off-se
 
 <table>
   <tr>
-    <td width="33%" align="center"><a href="images/White/02-front.jpg"><img src="images/grid/White/02-front.jpg" width="100%" alt="ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 1"></a></td>
-    <td width="33%" align="center"><a href="images/Black/03-back.jpg"><img src="images/grid/Black/03-back.jpg" width="100%" alt="ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 2"></a></td>
-    <td width="33%" align="center"><a href="images/White/04-back.jpg"><img src="images/grid/White/04-back.jpg" width="100%" alt="ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 3"></a></td>
+    <td width="33%" align="center"><a href="images/White/02-front.jpg"><img src="images/grid/White/02-front.jpg" width="100%" alt="10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 1"></a></td>
+    <td width="33%" align="center"><a href="images/Black/03-back.jpg"><img src="images/grid/Black/03-back.jpg" width="100%" alt="10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 2"></a></td>
+    <td width="33%" align="center"><a href="images/White/04-back.jpg"><img src="images/grid/White/04-back.jpg" width="100%" alt="10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 3"></a></td>
   </tr>
   <tr>
-    <td width="33%" align="center"><a href="images/Black/05-side.jpg"><img src="images/grid/Black/05-side.jpg" width="100%" alt="ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 4"></a></td>
-    <td width="33%" align="center"><a href="images/Black/06-ports.jpg"><img src="images/grid/Black/06-ports.jpg" width="100%" alt="ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 5"></a></td>
-    <td width="33%" align="center"><a href="images/White/07-ports.jpg"><img src="images/grid/White/07-ports.jpg" width="100%" alt="ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 6"></a></td>
+    <td width="33%" align="center"><a href="images/Black/05-side.jpg"><img src="images/grid/Black/05-side.jpg" width="100%" alt="10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 4"></a></td>
+    <td width="33%" align="center"><a href="images/Black/06-ports.jpg"><img src="images/grid/Black/06-ports.jpg" width="100%" alt="10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 5"></a></td>
+    <td width="33%" align="center"><a href="images/White/07-ports.jpg"><img src="images/grid/White/07-ports.jpg" width="100%" alt="10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 6"></a></td>
   </tr>
   <tr>
-    <td width="33%" align="center"><a href="images/Black/08-other.jpg"><img src="images/grid/Black/08-other.jpg" width="100%" alt="ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 7"></a></td>
-    <td width="33%" align="center"><a href="images/White/09-other.jpg"><img src="images/grid/White/09-other.jpg" width="100%" alt="ELWA110R76ST 10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 8"></a></td>
+    <td width="33%" align="center"><a href="images/Black/08-other.jpg"><img src="images/grid/Black/08-other.jpg" width="100%" alt="10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 7"></a></td>
+    <td width="33%" align="center"><a href="images/White/09-other.jpg"><img src="images/grid/White/09-other.jpg" width="100%" alt="10.95 Inch Android Commercial Tablet with PoE, 4GB+64GB and RGB LED Light - 8"></a></td>
     <td width="33%"></td>
   </tr>
 </table>
