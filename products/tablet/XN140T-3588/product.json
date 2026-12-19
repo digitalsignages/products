@@ -2,7 +2,7 @@
   "model": "XN140T-3588",
   "brand": "EELLNET",
   "name": {
-    "en": "XN140T-3588 14-inch Commercial Tablet with RK3588, 8GB RAM and 128GB Storage",
+    "en": "14-inch Commercial Tablet with RK3588, 8GB RAM and 128GB Storage",
     "zh": "XN140T-3588 14 英寸商用平板电脑，搭载 RK3588、8GB 内存和 128GB 存储"
   },
   "category": {
@@ -188,6 +188,7 @@
     "images/05-side.jpg",
     "images/06-side.jpg",
     "images/07-dimension.jpg",
-    "images/08-ports.jpg"
+    "images/08-ports.jpg",
+    "images/09-application.jpg"
   ]
 }

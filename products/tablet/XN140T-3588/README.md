@@ -1,8 +1,8 @@
-# XN140T-3588 14-inch Commercial Tablet with RK3588, 8GB RAM and 128GB Storage
+# 14-inch Commercial Tablet with RK3588, 8GB RAM and 128GB Storage
 
 > Model: **XN140T-3588** · Brand: EELLNET · [View on the official website](https://www.eellnetsignage.com/products/tablet/xn140t-3588-commercial-tablet?utm_source=github&utm_medium=referral&utm_campaign=products)
 
-![XN140T-3588 14-inch Commercial Tablet with RK3588, 8GB RAM and 128GB Storage](images/01-front.jpg)
+![14-inch Commercial Tablet with RK3588, 8GB RAM and 128GB Storage](images/01-front.jpg)
 
 The EELLNET XN140T-3588 is a 14-inch commercial tablet built on the Rockchip RK3588 octa-core platform with 8GB RAM and 128GB storage. The 1920×1080 panel with 10-point capacitive touch and 300 nits brightness is suited to counter-side ordering, reception desks and information points. WiFi, Bluetooth, Ethernet, 4G, 5G and PoE options let integrators match the unit to the network available at each site
 
@@ -107,7 +107,23 @@ All digital signage devices are packed to international shipping standards with 
 
 ## Gallery
 
-![XN140T-3588 14-inch Commercial Tablet with RK3588, 8GB RAM and 128GB Storage](images/03-back.jpg) ![XN140T-3588 14-inch Commercial Tablet with RK3588, 8GB RAM and 128GB Storage](images/05-side.jpg) ![XN140T-3588 14-inch Commercial Tablet with RK3588, 8GB RAM and 128GB Storage](images/06-side.jpg)
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="14-inch Commercial Tablet with RK3588, 8GB RAM and 128GB Storage - 1"></a></td>
+    <td width="33%" align="center"><a href="images/03-back.jpg"><img src="images/grid/03-back.jpg" width="100%" alt="14-inch Commercial Tablet with RK3588, 8GB RAM and 128GB Storage - 2"></a></td>
+    <td width="33%" align="center"><a href="images/04-back.jpg"><img src="images/grid/04-back.jpg" width="100%" alt="14-inch Commercial Tablet with RK3588, 8GB RAM and 128GB Storage - 3"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/05-side.jpg"><img src="images/grid/05-side.jpg" width="100%" alt="14-inch Commercial Tablet with RK3588, 8GB RAM and 128GB Storage - 4"></a></td>
+    <td width="33%" align="center"><a href="images/06-side.jpg"><img src="images/grid/06-side.jpg" width="100%" alt="14-inch Commercial Tablet with RK3588, 8GB RAM and 128GB Storage - 5"></a></td>
+    <td width="33%" align="center"><a href="images/07-dimension.jpg"><img src="images/grid/07-dimension.jpg" width="100%" alt="14-inch Commercial Tablet with RK3588, 8GB RAM and 128GB Storage - 6"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/08-ports.jpg"><img src="images/grid/08-ports.jpg" width="100%" alt="14-inch Commercial Tablet with RK3588, 8GB RAM and 128GB Storage - 7"></a></td>
+    <td width="33%"></td>
+    <td width="33%"></td>
+  </tr>
+</table>
 
 ## Contact
 

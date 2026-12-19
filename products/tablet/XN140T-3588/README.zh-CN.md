@@ -107,7 +107,23 @@ EELLNET XN140T-3588 是一款 14 英寸商用平板电脑，基于 Rockchip RK35
 
 ## 图片
 
-![XN140T-3588 14 英寸商用平板电脑，搭载 RK3588、8GB 内存和 128GB 存储](images/03-back.jpg) ![XN140T-3588 14 英寸商用平板电脑，搭载 RK3588、8GB 内存和 128GB 存储](images/05-side.jpg) ![XN140T-3588 14 英寸商用平板电脑，搭载 RK3588、8GB 内存和 128GB 存储](images/06-side.jpg)
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="XN140T-3588 14 英寸商用平板电脑，搭载 RK3588、8GB 内存和 128GB 存储 - 1"></a></td>
+    <td width="33%" align="center"><a href="images/03-back.jpg"><img src="images/grid/03-back.jpg" width="100%" alt="XN140T-3588 14 英寸商用平板电脑，搭载 RK3588、8GB 内存和 128GB 存储 - 2"></a></td>
+    <td width="33%" align="center"><a href="images/04-back.jpg"><img src="images/grid/04-back.jpg" width="100%" alt="XN140T-3588 14 英寸商用平板电脑，搭载 RK3588、8GB 内存和 128GB 存储 - 3"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/05-side.jpg"><img src="images/grid/05-side.jpg" width="100%" alt="XN140T-3588 14 英寸商用平板电脑，搭载 RK3588、8GB 内存和 128GB 存储 - 4"></a></td>
+    <td width="33%" align="center"><a href="images/06-side.jpg"><img src="images/grid/06-side.jpg" width="100%" alt="XN140T-3588 14 英寸商用平板电脑，搭载 RK3588、8GB 内存和 128GB 存储 - 5"></a></td>
+    <td width="33%" align="center"><a href="images/07-dimension.jpg"><img src="images/grid/07-dimension.jpg" width="100%" alt="XN140T-3588 14 英寸商用平板电脑，搭载 RK3588、8GB 内存和 128GB 存储 - 6"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/08-ports.jpg"><img src="images/grid/08-ports.jpg" width="100%" alt="XN140T-3588 14 英寸商用平板电脑，搭载 RK3588、8GB 内存和 128GB 存储 - 7"></a></td>
+    <td width="33%"></td>
+    <td width="33%"></td>
+  </tr>
+</table>
 
 ## 联系我们
 
