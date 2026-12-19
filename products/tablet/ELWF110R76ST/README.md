@@ -1,8 +1,8 @@
-# ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE
+# 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE
 
 > Model: **ELWF110R76ST** · Brand: EELLNET · [View on the official website](https://www.eellnetsignage.com/products/tablet/elwf110r76st-android-commercial-tablet?utm_source=github&utm_medium=referral&utm_campaign=products)
 
-![ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE](images/01-front.jpg)
+![10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE](images/01-front.jpg)
 
 The EELLNET ELWF110R76ST is a 10.95 inch Android commercial tablet with a 1920*1200 capacitive touch panel, 10 touch points and an RK3576S processor with 4GB RAM and 64GB storage. It is aimed at retail promotion, self-service ordering, corporate information and education use, with WiFi, Bluetooth, Ethernet and PoE connectivity. Units can be customized under OEM / ODM, starting from a single sample order.
 
@@ -109,22 +109,22 @@ Power is DC 12V input with a 12V/1.5A adapter. Connectivity includes WiFi, Bluet
 
 <table>
   <tr>
-    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 1"></a></td>
-    <td width="33%" align="center"><a href="images/03-back.jpg"><img src="images/grid/03-back.jpg" width="100%" alt="ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 2"></a></td>
-    <td width="33%" align="center"><a href="images/04-back.jpg"><img src="images/grid/04-back.jpg" width="100%" alt="ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 3"></a></td>
+    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 1"></a></td>
+    <td width="33%" align="center"><a href="images/03-back.jpg"><img src="images/grid/03-back.jpg" width="100%" alt="10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 2"></a></td>
+    <td width="33%" align="center"><a href="images/04-back.jpg"><img src="images/grid/04-back.jpg" width="100%" alt="10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 3"></a></td>
   </tr>
   <tr>
-    <td width="33%" align="center"><a href="images/05-back.jpg"><img src="images/grid/05-back.jpg" width="100%" alt="ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 4"></a></td>
-    <td width="33%" align="center"><a href="images/06-back.jpg"><img src="images/grid/06-back.jpg" width="100%" alt="ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 5"></a></td>
-    <td width="33%" align="center"><a href="images/07-back.jpg"><img src="images/grid/07-back.jpg" width="100%" alt="ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 6"></a></td>
+    <td width="33%" align="center"><a href="images/05-back.jpg"><img src="images/grid/05-back.jpg" width="100%" alt="10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 4"></a></td>
+    <td width="33%" align="center"><a href="images/06-back.jpg"><img src="images/grid/06-back.jpg" width="100%" alt="10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 5"></a></td>
+    <td width="33%" align="center"><a href="images/07-back.jpg"><img src="images/grid/07-back.jpg" width="100%" alt="10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 6"></a></td>
   </tr>
   <tr>
-    <td width="33%" align="center"><a href="images/08-side.jpg"><img src="images/grid/08-side.jpg" width="100%" alt="ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 7"></a></td>
-    <td width="33%" align="center"><a href="images/09-side.jpg"><img src="images/grid/09-side.jpg" width="100%" alt="ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 8"></a></td>
-    <td width="33%" align="center"><a href="images/10-side.jpg"><img src="images/grid/10-side.jpg" width="100%" alt="ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 9"></a></td>
+    <td width="33%" align="center"><a href="images/08-side.jpg"><img src="images/grid/08-side.jpg" width="100%" alt="10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 7"></a></td>
+    <td width="33%" align="center"><a href="images/09-side.jpg"><img src="images/grid/09-side.jpg" width="100%" alt="10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 8"></a></td>
+    <td width="33%" align="center"><a href="images/10-side.jpg"><img src="images/grid/10-side.jpg" width="100%" alt="10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 9"></a></td>
   </tr>
   <tr>
-    <td width="33%" align="center"><a href="images/11-other.jpg"><img src="images/grid/11-other.jpg" width="100%" alt="ELWF110R76ST 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 10"></a></td>
+    <td width="33%" align="center"><a href="images/11-other.jpg"><img src="images/grid/11-other.jpg" width="100%" alt="10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE - 10"></a></td>
     <td width="33%"></td>
     <td width="33%"></td>
   </tr>
