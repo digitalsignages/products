@@ -22,7 +22,7 @@ Official website: [www.eellnetsignage.com](https://www.eellnetsignage.com/?utm_s
 
 | Model | Product | Website |
 |---|---|---|
-| [ELWL110R76STH](products/indoor-lcd/ELWL110R76STH/) | ELWL110R76STH 10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch | [View](https://www.eellnetsignage.com/products/indoor-lcd/lcd-advertising-player-l-shaped-tablet-elwl110r76sth?utm_source=github&utm_medium=referral&utm_campaign=products) |
+| [ELWL110R76STH](products/indoor-lcd/ELWL110R76STH/) | 10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch | [View](https://www.eellnetsignage.com/products/indoor-lcd/lcd-advertising-player-l-shaped-tablet-elwl110r76sth?utm_source=github&utm_medium=referral&utm_campaign=products) |
 | [HYY-TA1533L](products/indoor-lcd/HYY-TA1533L/) | 15.6 Inch Indoor LCD Advertising Display — Android Desktop Digital Signage with Capacitive Touch and PoE | [View](https://www.eellnetsignage.com/products/indoor-lcd/desktop-digital-signage-15-6-inch?utm_source=github&utm_medium=referral&utm_campaign=products) |
 | [HYY-TA1566](products/indoor-lcd/HYY-TA1566/) | 15.6 Inch Wall Mounted LCD Advertising Player with 10-Point Capacitive Touch and Android | [View](https://www.eellnetsignage.com/products/indoor-lcd/15-6-inch-wall-mounted-lcd-advertising-player?utm_source=github&utm_medium=referral&utm_campaign=products) |
 

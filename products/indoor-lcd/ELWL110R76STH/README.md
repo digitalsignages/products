@@ -1,8 +1,8 @@
-# ELWL110R76STH 10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch
+# 10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch
 
 > Model: **ELWL110R76STH** · Brand: EELLNET · [View on the official website](https://www.eellnetsignage.com/products/indoor-lcd/lcd-advertising-player-l-shaped-tablet-elwl110r76sth?utm_source=github&utm_medium=referral&utm_campaign=products)
 
-![ELWL110R76STH 10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch](images/01-front.jpg)
+![10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch](images/01-front.jpg)
 
 The EELLNET ELWL110R76STH is a 10.95-inch L-shaped tablet built as a desktop digital signage terminal for counters, reception desks and order points. It pairs a 1920×1200 landscape tablet display with 10-point capacitive touch, Android on an RK3576S processor, and WiFi, Bluetooth, Ethernet and PoE networking. Buyers who need a compact LCD advertising player with a fixed, angled screen position get a single unit that runs from a 12V adapter and holds CE, FCC and CCC certification.
 
@@ -109,13 +109,13 @@ Lead time is about one month in peak season and within 15 business days in off s
 
 <table>
   <tr>
-    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="ELWL110R76STH 10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch - 1"></a></td>
-    <td width="33%" align="center"><a href="images/03-front.jpg"><img src="images/grid/03-front.jpg" width="100%" alt="ELWL110R76STH 10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch - 2"></a></td>
-    <td width="33%" align="center"><a href="images/04-front.jpg"><img src="images/grid/04-front.jpg" width="100%" alt="ELWL110R76STH 10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch - 3"></a></td>
+    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch - 1"></a></td>
+    <td width="33%" align="center"><a href="images/03-front.jpg"><img src="images/grid/03-front.jpg" width="100%" alt="10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch - 2"></a></td>
+    <td width="33%" align="center"><a href="images/04-front.jpg"><img src="images/grid/04-front.jpg" width="100%" alt="10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch - 3"></a></td>
   </tr>
   <tr>
-    <td width="33%" align="center"><a href="images/05-front.jpg"><img src="images/grid/05-front.jpg" width="100%" alt="ELWL110R76STH 10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch - 4"></a></td>
-    <td width="33%" align="center"><a href="images/06-front.jpg"><img src="images/grid/06-front.jpg" width="100%" alt="ELWL110R76STH 10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch - 5"></a></td>
+    <td width="33%" align="center"><a href="images/05-front.jpg"><img src="images/grid/05-front.jpg" width="100%" alt="10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch - 4"></a></td>
+    <td width="33%" align="center"><a href="images/06-front.jpg"><img src="images/grid/06-front.jpg" width="100%" alt="10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch - 5"></a></td>
     <td width="33%"></td>
   </tr>
 </table>
