@@ -63,6 +63,8 @@ HYY-TS-A3270-69 的正面是一块 27 英寸黑色面板，边框纤薄，图中
 
 背面视图显示，安装板固定在两个扬声器网罩之间；这块安装板即为设备的壁挂安装点。两个内置 5W 扬声器让一体机无需额外硬件即可为公告和视频内容提供音频输出。
 
+![后置安装板，位于两个 5W 扬声器之间](images/08-back.jpg)
+
 ### 尺寸：643.6 x 382 x 55.7 mm
 
 尺寸图展示了设备正面、侧面和背面布局。机壳尺寸为 643.6 x 382 x 55.7 mm，工作温度范围为 0~40 ℃。
@@ -93,7 +95,18 @@ HDMI x1、USB3.0 x1、USB2.0 x1、RJ45 x1 以及 3.5 mm 耳机接口。电源输
 
 ## 图片
 
-![HYY-TS-A3270-69 27 英寸壁挂式数字标牌一体机，电容触控，2560 x 1440 IPS 显示屏](images/03-back.jpg) ![HYY-TS-A3270-69 27 英寸壁挂式数字标牌一体机，电容触控，2560 x 1440 IPS 显示屏](images/04-side.jpg) ![HYY-TS-A3270-69 27 英寸壁挂式数字标牌一体机，电容触控，2560 x 1440 IPS 显示屏](images/06-application.jpg)
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="HYY-TS-A3270-69 27 英寸壁挂式数字标牌一体机，电容触控，2560 x 1440 IPS 显示屏 - 1"></a></td>
+    <td width="33%" align="center"><a href="images/03-back.jpg"><img src="images/grid/03-back.jpg" width="100%" alt="HYY-TS-A3270-69 27 英寸壁挂式数字标牌一体机，电容触控，2560 x 1440 IPS 显示屏 - 2"></a></td>
+    <td width="33%" align="center"><a href="images/04-side.jpg"><img src="images/grid/04-side.jpg" width="100%" alt="HYY-TS-A3270-69 27 英寸壁挂式数字标牌一体机，电容触控，2560 x 1440 IPS 显示屏 - 3"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/05-dimension.jpg"><img src="images/grid/05-dimension.jpg" width="100%" alt="HYY-TS-A3270-69 27 英寸壁挂式数字标牌一体机，电容触控，2560 x 1440 IPS 显示屏 - 4"></a></td>
+    <td width="33%" align="center"><a href="images/06-application.jpg"><img src="images/grid/06-application.jpg" width="100%" alt="HYY-TS-A3270-69 27 英寸壁挂式数字标牌一体机，电容触控，2560 x 1440 IPS 显示屏 - 5"></a></td>
+    <td width="33%" align="center"><a href="images/07-ports.jpg"><img src="images/grid/07-ports.jpg" width="100%" alt="HYY-TS-A3270-69 27 英寸壁挂式数字标牌一体机，电容触控，2560 x 1440 IPS 显示屏 - 6"></a></td>
+  </tr>
+</table>
 
 ## 联系我们
 

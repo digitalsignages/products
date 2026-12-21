@@ -1,19 +1,19 @@
-# Android Media Player Board with Amlogic S905X4 Quad Core CPU HK1RBOX-X4
+# HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU
 
 > Model: **HK1RBOX-X4** · Brand: EELLNET · [View on the official website](https://www.eellnetsignage.com/products/embedded/hk1rbox-x4-android-media-player-board?utm_source=github&utm_medium=referral&utm_campaign=products)
 
-![Android Media Player Board with Amlogic S905X4 Quad Core CPU HK1RBOX-X4](images/01-front.jpg)
+![HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU](images/01-front.jpg)
 
-The HK1RBOX-X4 is a compact Android media player board built on the Amlogic S905X4 64-bit quad core ARM Cortex-A55 CPU, with 2GB RAM and 16GB storage. It connects to a display through HDMI and to the network through WiFi, Bluetooth or RJ45 Ethernet, making it a flexible playback unit for integrators and display projects. Each unit is tested with a dedicated test app and run through more than 4 hours of stress burn-in before shipment.
+The HK1RBOX-X4 is a compact Android embedded box from EELLNET, built on an Amlogic S905X4 64-bit quad core CPU with 2GB RAM and 16GB storage. As an embedded media player board for commercial displays, it brings HDMI, USB 3.0, USB 2.0, RJ45 Ethernet, WiFi and Bluetooth together in a 122×86×23 mm housing. Units ship as standard or configured to your project, with OEM/ODM customization and a 1-year whole-unit warranty.
 
 ## Highlights
 
-- **Android Platform, Amlogic S905X4 CPU** — Runs on Android with an Amlogic S905X4 64-bit quad core ARM Cortex-A55 CPU, paired with 2GB RAM and 16GB storage for everyday content playback.
-- **Network Options for Remote Content Updates** — WiFi, Bluetooth and an RJ45 Ethernet port give integrators a choice of wireless or wired connection when pushing playlists and content to the player.
-- **Full Set of Interfaces** — HDMI, USB 3.0, USB 2.0, RJ45, a TF card slot, a 3.5mm earphone jack and a DC power input, so local media and peripherals can be connected directly.
-- **Compact Chassis, Flexible Placement** — At 122×86×23 mm and 0.11 kg, the player can be fixed to a wall, set on a desktop or moved between sites, with a 5V 2A power supply.
-- **Tested Before Every Shipment** — Every unit is checked with a dedicated test app and run through more than 4 hours of stress burn-in before dispatch, and the whole unit carries a 1-year warranty.
-- **OEM / ODM Customisation** — Board, chip, memory and storage configurations, enclosure colour and size, startup screen, packaging and customer logo can be customised; sample orders start from 1 unit.
+- **Amlogic S905X4 processing** — 64-bit quad core ARM® Cortex™ A55 CPU with 2GB RAM and 16GB storage handles Android-based content playback in a small footprint.
+- **Flexible network options** — WiFi, Bluetooth and an RJ45 Ethernet port let you choose wireless or wired connectivity depending on the site.
+- **Full interface set** — HDMI×1, USB 3.0×1, USB 2.0×1, RJ45×1, TF card slot×1, 3.5mm earphone and DC power input, powered by a 5V 2A supply.
+- **Compact and light** — At 122×86×23 mm and 0.11 kg, the box fits desktop placement, mounted installation or portable use, and operates from 0~40 ℃.
+- **Tested before shipment** — Every unit is checked with a dedicated test APP and put through more than 4 hours of stress aging before it leaves the line.
+- **OEM / ODM customization** — Customize the board, chip, memory or storage, enclosure color and size, operating system, boot screen, packaging and customer logo — minimum order quantity 1 unit.
 
 ## Specifications
 
@@ -33,86 +33,86 @@ The HK1RBOX-X4 is a compact Android media player board built on the Amlogic S905
 
 ## Use Cases
 
-- **Retail** — Store chains place the player behind counter displays or shelf screens and update promotions over WiFi or Ethernet instead of visiting each site. The small footprint allows placement in tight spaces, and USB or TF card loading covers locations with limited network access.
-- **Transportation** — Station halls, waiting areas and ticket counters can run passenger information and timetable loops from a player that fits into compact enclosures. Wired Ethernet keeps content in sync from a central point, and the 0~40 ℃ operating range suits indoor terminal environments.
-- **Corporate & Education** — Corporate lobbies, training rooms and classrooms can use the player to drive a connected screen with announcements, schedules or instructional content. Content can be updated remotely or loaded from a USB drive or TF card.
-- **Hospitality** — Hotels, restaurants and lounges use the player to loop welcome messages and promotions on guest-facing screens. Bluetooth and WiFi keep installation simple where cabling is difficult, while the RJ45 port provides a stable wired option.
+- **Retail** — Store teams can run promotional and product content from one box connected to a display by HDMI, and refresh playlists remotely over WiFi or Ethernet. The 16GB storage keeps local content on the device when the network is unavailable.
+- **Transportation** — In waiting areas, ticket halls and platform information points, the small chassis can be installed close to the screen with minimal space. Wired Ethernet through the RJ45 port keeps the connection stable where wireless coverage is crowded.
+- **Corporate & Education** — Reception areas, showrooms and training rooms can use the HK1RBOX-X4 to feed scheduled announcements, wayfinding or training loops to a display. The TF card slot and USB ports allow content to be loaded on site without a network.
+- **Hospitality** — Hotels and restaurants use the box to present guest information and promotions on screens throughout the property. Bluetooth and WiFi support wireless peripherals and network access, while the compact housing keeps installation discreet.
 
 ## Product Details
 
-### Rear Panel Connections
+### Rear panel: HDMI output, RJ45 Ethernet and DC power input
 
-The rear panel groups the main connections: an HDMI output for the display, an RJ45 Ethernet port, a 3.5mm earphone jack and the DC power input. Grouping these on one side keeps cabling tidy and makes the player easy to install behind a screen or inside a display housing.
+The rear panel groups the connections a display installation needs most: one HDMI output, one RJ45 Ethernet port and the DC power input for the 5V 2A supply. Wired Ethernet is a practical choice where WiFi coverage is weak or shared, and the single HDMI run keeps cabling simple between the box and the screen.
 
-![Rear Panel Connections](images/11-ports.jpg)
+![Rear panel: HDMI output, RJ45 Ethernet and DC power input](images/11-ports.jpg)
 
-### Side Access to USB and TF Card Slot
+### Side access to USB 3.0, USB 2.0 and the TF card slot
 
-One side of the chassis carries the TF card slot alongside the USB 3.0 and USB 2.0 ports. This makes it simple to load content from a memory card or USB drive, or to connect peripherals, without removing the player from its position.
+One USB 3.0 port and one USB 2.0 port sit next to the TF card slot on the side of the housing, so content can be loaded from a memory card or peripherals connected without removing the box from its position. Side access also makes it easy to reach the ports when the unit is placed close to a display.
 
-![Side Access to USB and TF Card Slot](images/12-ports.jpg)
+![Side access to USB 3.0, USB 2.0 and the TF card slot](images/12-ports.jpg)
 
-### Compact Casing with Ventilation
+### 122×86×23 mm housing with side ventilation
 
-The ribbed side profile with ventilation openings helps the player shed heat during long operating hours. The enclosure measures 122×86×23 mm and weighs 0.11 kg, so it takes up very little space and can be placed on a desktop or fixed to a wall.
+The ribbed side profile includes ventilation openings that help move air through the 122×86×23 mm enclosure. With a net weight of 0.11 kg, the box adds very little load to a shelf, bracket or display back, and it is rated for an operating temperature range of 0~40 ℃.
 
-![Compact Casing with Ventilation](images/13-side.jpg)
+![122×86×23 mm housing with side ventilation](images/13-side.jpg)
 
-### Wireless and Wired Content Delivery
+### Android media player board with app-based playback
 
-With WiFi and Bluetooth on board, the player can sit near the screen and receive content without additional cabling. Where a stable wired link is preferred, the RJ45 port connects the player to the site network for scheduled updates from a central location.
+The HK1RBOX-X4 runs Android on an Amlogic S905X4 64-bit quad core ARM® Cortex™ A55 CPU with 2GB RAM and 16GB storage, so content can be delivered through the playback app your project uses. For OEM/ODM orders, the operating system and boot screen can be customized to match your deployment.
 
-![Wireless and Wired Content Delivery](images/14-application.jpg)
+![Android media player board with app-based playback](images/14-application.jpg)
 
-### What Ships in the Box
+### Flat underside for desktop, mounted or portable installation
 
-Each player is packed in its retail box together with the power adapter, cable, remote control and user manual. Accessories are packed separately inside the carton to avoid scratching or impact damage during transit.
+The perforated base plate gives the box a flat, stable underside for desktop placement, and the same housing can be mounted or carried for portable use. This makes it straightforward to position beside a screen, on a counter area or inside an equipment cabinet, while the light 0.11 kg weight keeps handling and shipping simple.
 
-![What Ships in the Box](images/15-other.jpg)
+![Flat underside for desktop, mounted or portable installation](images/15-back.jpg)
 
 ## FAQ
 
-**Which operating system does the HK1RBOX-X4 run?**
+**Can I order one unit to evaluate before a bulk order?**
 
-The player runs on Android and is powered by an Amlogic S905X4 64-bit quad core ARM Cortex-A55 CPU with 2GB RAM and 16GB storage.
+Yes. The minimum order quantity is 1 unit, so you can place a sample order to verify quality and compatibility before committing to a larger order.
 
-**Can content be loaded locally without a network?**
+**What can be customized for OEM / ODM projects?**
 
-Yes. The player has a TF card slot plus one USB 3.0 port and one USB 2.0 port, so playlists and files can be loaded from removable media.
+Hardware can be customized at board, chip, memory and storage level; the enclosure color and size can be changed; software can be tailored by operating system and boot screen; packaging and customer logo can also be customized.
 
-**Does it support a wired network connection?**
+**Is each unit tested before shipment?**
 
-Yes. In addition to WiFi and Bluetooth, the unit has an RJ45 Ethernet port for a wired network connection.
+Every device is tested with a dedicated test APP and undergoes more than 4 hours of stress aging before dispatch.
 
-**What power supply does it need?**
+**What is the lead time and which trade terms do you accept?**
 
-The player uses a 5V 2A power supply connected through its DC power input.
+In off-peak season, orders ship within 15 working days; during peak season the lead time is about one month. Trade terms include EXW, FOB, CIF, CFR, DDP and DAP, with payment by L/C, T/T, D/P or PayPal. The nearest port is Shenzhen.
 
-**What is the operating temperature range?**
+**Which interfaces does the HK1RBOX-X4 offer?**
 
-The stated operating temperature is 0~40 ℃.
+HDMI×1, USB 3.0×1, USB 2.0×1, RJ45×1, TF card slot×1, 3.5mm earphone and DC power input. Network connectivity covers WiFi, Bluetooth and Ethernet, and the unit runs on a 5V 2A power supply.
 
-**Can I order a sample first, and what are the lead times and warranty?**
+**What warranty and support are included?**
 
-Sample orders are accepted with a minimum order quantity of 1 unit. Lead time is about 15 working days in the off season and about one month in peak season, and the whole unit carries a 1-year warranty.
+The whole unit carries a 1-year warranty. For technical questions or after-sales support, contact info@eellnet.com, call or WhatsApp +86 177 5783 8687.
 
 ## Gallery
 
 <table>
   <tr>
-    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="Android Media Player Board with Amlogic S905X4 Quad Core CPU HK1RBOX-X4 - 1"></a></td>
-    <td width="33%" align="center"><a href="images/03-front.jpg"><img src="images/grid/03-front.jpg" width="100%" alt="Android Media Player Board with Amlogic S905X4 Quad Core CPU HK1RBOX-X4 - 2"></a></td>
-    <td width="33%" align="center"><a href="images/04-back.jpg"><img src="images/grid/04-back.jpg" width="100%" alt="Android Media Player Board with Amlogic S905X4 Quad Core CPU HK1RBOX-X4 - 3"></a></td>
+    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU - 1"></a></td>
+    <td width="33%" align="center"><a href="images/03-front.jpg"><img src="images/grid/03-front.jpg" width="100%" alt="HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU - 2"></a></td>
+    <td width="33%" align="center"><a href="images/04-side.jpg"><img src="images/grid/04-side.jpg" width="100%" alt="HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU - 3"></a></td>
   </tr>
   <tr>
-    <td width="33%" align="center"><a href="images/05-side.jpg"><img src="images/grid/05-side.jpg" width="100%" alt="Android Media Player Board with Amlogic S905X4 Quad Core CPU HK1RBOX-X4 - 4"></a></td>
-    <td width="33%" align="center"><a href="images/06-application.jpg"><img src="images/grid/06-application.jpg" width="100%" alt="Android Media Player Board with Amlogic S905X4 Quad Core CPU HK1RBOX-X4 - 5"></a></td>
-    <td width="33%" align="center"><a href="images/07-application.jpg"><img src="images/grid/07-application.jpg" width="100%" alt="Android Media Player Board with Amlogic S905X4 Quad Core CPU HK1RBOX-X4 - 6"></a></td>
+    <td width="33%" align="center"><a href="images/05-application.jpg"><img src="images/grid/05-application.jpg" width="100%" alt="HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU - 4"></a></td>
+    <td width="33%" align="center"><a href="images/06-application.jpg"><img src="images/grid/06-application.jpg" width="100%" alt="HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU - 5"></a></td>
+    <td width="33%" align="center"><a href="images/07-application.jpg"><img src="images/grid/07-application.jpg" width="100%" alt="HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU - 6"></a></td>
   </tr>
   <tr>
-    <td width="33%" align="center"><a href="images/08-application.jpg"><img src="images/grid/08-application.jpg" width="100%" alt="Android Media Player Board with Amlogic S905X4 Quad Core CPU HK1RBOX-X4 - 7"></a></td>
-    <td width="33%" align="center"><a href="images/09-application.jpg"><img src="images/grid/09-application.jpg" width="100%" alt="Android Media Player Board with Amlogic S905X4 Quad Core CPU HK1RBOX-X4 - 8"></a></td>
-    <td width="33%" align="center"><a href="images/10-ports.jpg"><img src="images/grid/10-ports.jpg" width="100%" alt="Android Media Player Board with Amlogic S905X4 Quad Core CPU HK1RBOX-X4 - 9"></a></td>
+    <td width="33%" align="center"><a href="images/08-application.jpg"><img src="images/grid/08-application.jpg" width="100%" alt="HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU - 7"></a></td>
+    <td width="33%" align="center"><a href="images/09-ports.jpg"><img src="images/grid/09-ports.jpg" width="100%" alt="HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU - 8"></a></td>
+    <td width="33%" align="center"><a href="images/10-other.jpg"><img src="images/grid/10-other.jpg" width="100%" alt="HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU - 9"></a></td>
   </tr>
 </table>
 

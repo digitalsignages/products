@@ -2,8 +2,8 @@
   "model": "HK1RBOX-X4",
   "brand": "EELLNET",
   "name": {
-    "en": "Android Media Player Board with Amlogic S905X4 Quad Core CPU HK1RBOX-X4",
-    "zh": "HK1RBOX-X4 Android 媒体播放器主板，搭载 Amlogic S905X4 四核 CPU"
+    "en": "HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU",
+    "zh": "HK1RBOX-X4 安卓嵌入式媒体播放器主板，搭载 Amlogic S905X4 CPU"
   },
   "category": {
     "key": "embedded",
@@ -112,17 +112,17 @@
     "images/01-front.jpg",
     "images/02-front.jpg",
     "images/03-front.jpg",
-    "images/04-back.jpg",
-    "images/05-side.jpg",
+    "images/04-side.jpg",
+    "images/05-application.jpg",
     "images/06-application.jpg",
     "images/07-application.jpg",
     "images/08-application.jpg",
-    "images/09-application.jpg",
-    "images/10-ports.jpg",
+    "images/09-ports.jpg",
+    "images/10-other.jpg",
     "images/11-ports.jpg",
     "images/12-ports.jpg",
     "images/13-side.jpg",
     "images/14-application.jpg",
-    "images/15-other.jpg"
+    "images/15-back.jpg"
   ]
 }

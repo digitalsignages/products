@@ -1,19 +1,19 @@
-# HK1RBOX-X4 Android 媒体播放器主板，搭载 Amlogic S905X4 四核 CPU
+# HK1RBOX-X4 安卓嵌入式媒体播放器主板，搭载 Amlogic S905X4 CPU
 
 > 型号: **HK1RBOX-X4** · 品牌: EELLNET · [在官网查看](https://www.eellnetsignage.com/zh/products/embedded/hk1rbox-x4-android-media-player-board?utm_source=github&utm_medium=referral&utm_campaign=products)
 
-![HK1RBOX-X4 Android 媒体播放器主板，搭载 Amlogic S905X4 四核 CPU](images/01-front.jpg)
+![HK1RBOX-X4 安卓嵌入式媒体播放器主板，搭载 Amlogic S905X4 CPU](images/01-front.jpg)
 
-HK1RBOX-X4 是一款紧凑型 Android 媒体播放器主板，基于 Amlogic S905X4 64 位四核 ARM Cortex-A55 CPU 打造，配备 2GB RAM 和 16GB 存储。它通过 HDMI 连接显示设备，并可通过 WiFi、蓝牙或 RJ45 以太网接入网络，是系统集成商和显示项目灵活可靠的播放单元。每台设备在出货前均使用专用测试应用进行检测，并经过 4 小时以上的压力老化测试。
+HK1RBOX-X4 是 EELLNET 推出的一款紧凑型安卓嵌入式盒式主机，采用 Amlogic S905X4 64 位四核 CPU，配备 2GB RAM 和 16GB 存储。作为面向商用显示屏的嵌入式媒体播放器主板，它在 122×86×23 mm 的机身内集成了 HDMI、USB 3.0、USB 2.0、RJ45 以太网、WiFi 和蓝牙。设备可按标准配置出货，也可根据项目需求配置，支持 OEM/ODM 定制，并提供整机 1 年保修。
 
 ## 产品亮点
 
-- **Android 平台，Amlogic S905X4 CPU** — 运行 Android 系统，搭载 Amlogic S905X4 64 位四核 ARM Cortex-A55 CPU，并配备 2GB RAM 和 16GB 存储，满足日常内容播放需求。
-- **远程内容更新的网络选项** — WiFi、蓝牙和 RJ45 以太网口让系统集成商在向播放器推送播放列表和内容时，可灵活选择无线或有线连接。
-- **齐全的接口配置** — 配有 HDMI、USB 3.0、USB 2.0、RJ45、TF 卡槽、3.5mm 耳机插孔和 DC 电源输入，可直接连接本地媒体和外设。
-- **紧凑机身，灵活安装** — 尺寸为 122×86×23 mm，重量为 0.11 kg，可固定在墙面、放置在桌面或在不同场所间移动，使用 5V 2A 电源供电。
-- **每台出货前均经过测试** — 每台设备在发货前均使用专用测试应用进行检测，并经过 4 小时以上的压力老化测试；整机提供 1 年保修。
-- **OEM / ODM 定制** — 主板、芯片、内存和存储配置、外壳颜色和尺寸、开机画面、包装及客户 logo 均可定制；样品订单 1 台起订。
+- **Amlogic S905X4 处理器** — 64 位四核 ARM® Cortex™ A55 CPU，搭配 2GB RAM 和 16GB 存储，以小体积实现基于安卓的内容播放。
+- **灵活的网络连接** — WiFi、蓝牙和 RJ45 以太网口，可根据现场情况选择无线或有线连接。
+- **接口齐全** — HDMI×1、USB 3.0×1、USB 2.0×1、RJ45×1、TF 卡槽×1、3.5mm 耳机接口及 DC 电源输入，由 5V 2A 电源供电。
+- **小巧轻便** — 122×86×23 mm、0.11 kg，可桌面放置、固定安装或便携使用，工作温度为 0~40 ℃。
+- **出货前检测** — 每台设备均使用专用测试 APP 进行检测，并在下线前经过 4 小时以上的压力老化。
+- **OEM / ODM 定制** — 可定制主板、芯片、内存或存储、外壳颜色与尺寸、操作系统、开机画面、包装及客户 Logo，最小起订量 1 台。
 
 ## 规格参数
 
@@ -33,86 +33,86 @@ HK1RBOX-X4 是一款紧凑型 Android 媒体播放器主板，基于 Amlogic S90
 
 ## 应用场景
 
-- **零售** — 连锁门店可将播放器安装在柜台展示屏或货架屏后方，通过 WiFi 或以太网更新促销内容，无需逐店现场操作。小巧的体积便于在狭小空间内安装，而 USB 或 TF 卡加载方式可覆盖网络条件有限的场所。
-- **交通** — 车站大厅、候车区和售票柜台可使用该播放器播放乘客信息和时刻表循环内容，并可装入紧凑型外壳。有线以太网可从中心位置保持内容同步，0~40 ℃ 的工作温度范围适合室内交通场站环境。
-- **企业与教育** — 企业大堂、培训室和教室可使用该播放器驱动所连接的屏幕，显示公告、日程或教学 content。内容可远程更新，也可通过 U 盘或 TF 卡加载。
-- **酒店与餐饮** — 酒店、餐厅和休息区可使用该播放器在面向宾客的屏幕上循环播放欢迎信息和促销内容。在布线困难的场所，蓝牙和 WiFi 可简化安装；RJ45 接口则提供稳定的有线连接选项。
+- **零售** — 门店团队可通过一台以 HDMI 连接显示屏的主机播放促销和产品内容，并通过 WiFi 或以太网远程更新播放列表。16GB 存储可在网络不可用时保留设备上的本地内容。
+- **交通** — 在候车区、售票大厅和站台信息点，小巧的机身可紧贴屏幕安装，占用空间极小。通过 RJ45 接口的有线以太网，可在无线信号拥挤的环境中保持连接稳定。
+- **企业与教育** — 接待区、展厅和培训室可使用 HK1RBOX-X4 向显示屏推送定时公告、导览信息或培训循环内容。TF 卡槽和 USB 接口便于在现场无网络的情况下加载内容。
+- **酒店与餐饮** — 酒店和餐厅使用该主机在场所内各处的屏幕上展示宾客信息和促销内容。蓝牙和 WiFi 可支持无线外设和网络接入，紧凑的机身让安装更不显眼。
 
 ## 产品详情
 
-### 后面板接口
+### 后面板：HDMI 输出、RJ45 以太网和 DC 电源输入
 
-后面板集中布置主要接口：用于连接显示设备的 HDMI 输出、RJ45 以太网口、3.5mm 耳机插孔以及 DC 电源输入。将这些接口集中在同一侧，便于理线，也使播放器易于安装在屏幕后方或显示外壳内部。
+后面板集中了显示屏安装最常用的接口：1 个 HDMI 输出、1 个 RJ45 以太网口，以及 5V 2A 电源的 DC 电源输入。在 WiFi 信号较弱或多人共用的环境中，有线以太网是更实用的选择；单路 HDMI 连接也让主机与屏幕之间的布线更加简单。
 
-![后面板接口](images/11-ports.jpg)
+![后面板：HDMI 输出、RJ45 以太网和 DC 电源输入](images/11-ports.jpg)
 
-### 侧面 USB 与 TF 卡槽
+### 侧面配备 USB 3.0、USB 2.0 和 TF 卡槽，方便接入
 
-机身一侧设有 TF 卡槽以及 USB 3.0 和 USB 2.0 接口。无需移动播放器即可从存储卡或 U 盘加载内容，或连接外设。
+机身侧面设有 1 个 USB 3.0 接口、1 个 USB 2.0 接口和 TF 卡槽，无需将主机从安装位置取下，即可通过存储卡加载内容或连接外设。当设备靠近显示屏放置时，侧向接口也让插拔更加方便。
 
-![侧面 USB 与 TF 卡槽](images/12-ports.jpg)
+![侧面配备 USB 3.0、USB 2.0 和 TF 卡槽，方便接入](images/12-ports.jpg)
 
-### 紧凑散热外壳
+### 122×86×23 mm 机身，侧面散热孔设计
 
-带散热筋和通风开口的侧面轮廓有助于播放器在长时间运行时散热。外壳尺寸为 122×86×23 mm，重量为 0.11 kg，占用空间很小，可放置在桌面上或固定在墙面上。
+带条纹的侧面轮廓上开有散热孔，有助于空气在 122×86×23 mm 的机壳内流通。整机净重 0.11 kg，对置物架、支架或显示屏背部的承重负担很小，工作温度范围为 0~40 ℃。
 
-![紧凑散热外壳](images/13-side.jpg)
+![122×86×23 mm 机身，侧面散热孔设计](images/13-side.jpg)
 
-### 无线与有线内容传输
+### 安卓媒体播放器主板，支持应用播放
 
-内置 WiFi 和蓝牙，播放器可放置在屏幕附近，无需额外布线即可接收内容。在更偏好稳定有线连接的场景中，RJ45 接口可将播放器接入现场网络，以便从中心位置进行定时更新。
+HK1RBOX-X4 基于 Amlogic S905X4 64 位四核 ARM® Cortex™ A55 CPU，配备 2GB RAM 和 16GB 存储，运行安卓系统，可通过您项目所用的播放应用发布内容。对于 OEM/ODM 订单，可定制操作系统和开机画面，以适配您的部署需求。
 
-![无线与有线内容传输](images/14-application.jpg)
+![安卓媒体播放器主板，支持应用播放](images/14-application.jpg)
 
-### 包装清单
+### 平整底面，支持桌面、固定安装或便携使用
 
-每台播放器均装入零售包装盒，随附电源适配器、线缆、遥控器和用户手册。配件在纸箱内单独包装，以避免运输过程中刮伤或碰撞损坏。
+带孔的底板为机身提供平整稳固的底面，便于桌面放置；同一机身也可固定安装或随身携带使用。因此，无论放在屏幕旁、柜台区域还是设备柜内，都能轻松定位；0.11 kg 的轻巧重量也让搬运和运输更为简单。
 
-![包装清单](images/15-other.jpg)
+![平整底面，支持桌面、固定安装或便携使用](images/15-back.jpg)
 
 ## 常见问题
 
-**HK1RBOX-X4 运行什么操作系统？**
+**批量订购前可以先订购 1 台进行评估吗？**
 
-该播放器运行 Android 系统，搭载 Amlogic S905X4 64 位四核 ARM Cortex-A55 CPU，配备 2GB RAM 和 16GB 存储。
+可以。最小起订量为 1 台，您可以先下样品订单，验证质量和兼容性后再决定是否大批量订购。
 
-**没有网络时能否本地加载内容？**
+**OEM / ODM 项目可以定制哪些内容？**
 
-可以。播放器配有 TF 卡槽、1 个 USB 3.0 接口和 1 个 USB 2.0 接口，可从可移动存储介质加载播放列表和文件。
+硬件层面可定制主板、芯片、内存和存储；外壳颜色和尺寸可更改；软件可按操作系统和开机画面进行定制；包装和客户 Logo 也可定制。
 
-**是否支持有线网络连接？**
+**每台设备出货前都会检测吗？**
 
-支持。除 WiFi 和蓝牙外，设备还配有 RJ45 以太网口，可进行有线网络连接。
+每台设备均使用专用测试 APP 进行检测，并在发货前经过 4 小时以上的压力老化。
 
-**需要什么电源？**
+**交货期是多久？接受哪些贸易条款？**
 
-播放器使用 5V 2A 电源，通过 DC 电源输入接口供电。
+淡季订单在 15 个工作日内发货；旺季交货期约为 1 个月。贸易条款包括 EXW、FOB、CIF、CFR、DDP 和 DAP，付款方式支持 L/C、T/T、D/P 或 PayPal。最近港口为深圳。
 
-**工作温度范围是多少？**
+**HK1RBOX-X4 提供哪些接口？**
 
-标称工作温度为 0~40 ℃。
+HDMI×1、USB 3.0×1、USB 2.0×1、RJ45×1、TF 卡槽×1、3.5mm 耳机接口和 DC 电源输入。网络连接支持 WiFi、蓝牙和以太网，设备采用 5V 2A 电源供电。
 
-**可以先订样品吗？交期和保修怎样？**
+**包含哪些保修和支持服务？**
 
-可以订样品，最小起订量为 1 台。淡季交期约 15 个工作日，旺季约 1 个月；整机提供 1 年保修。
+整机提供 1 年保修。如有技术问题或售后支持需求，请联系 info@eellnet.com，或致电/通过 WhatsApp 联系 +86 177 5783 8687。
 
 ## 图片
 
 <table>
   <tr>
-    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="HK1RBOX-X4 Android 媒体播放器主板，搭载 Amlogic S905X4 四核 CPU - 1"></a></td>
-    <td width="33%" align="center"><a href="images/03-front.jpg"><img src="images/grid/03-front.jpg" width="100%" alt="HK1RBOX-X4 Android 媒体播放器主板，搭载 Amlogic S905X4 四核 CPU - 2"></a></td>
-    <td width="33%" align="center"><a href="images/04-back.jpg"><img src="images/grid/04-back.jpg" width="100%" alt="HK1RBOX-X4 Android 媒体播放器主板，搭载 Amlogic S905X4 四核 CPU - 3"></a></td>
+    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="HK1RBOX-X4 安卓嵌入式媒体播放器主板，搭载 Amlogic S905X4 CPU - 1"></a></td>
+    <td width="33%" align="center"><a href="images/03-front.jpg"><img src="images/grid/03-front.jpg" width="100%" alt="HK1RBOX-X4 安卓嵌入式媒体播放器主板，搭载 Amlogic S905X4 CPU - 2"></a></td>
+    <td width="33%" align="center"><a href="images/04-side.jpg"><img src="images/grid/04-side.jpg" width="100%" alt="HK1RBOX-X4 安卓嵌入式媒体播放器主板，搭载 Amlogic S905X4 CPU - 3"></a></td>
   </tr>
   <tr>
-    <td width="33%" align="center"><a href="images/05-side.jpg"><img src="images/grid/05-side.jpg" width="100%" alt="HK1RBOX-X4 Android 媒体播放器主板，搭载 Amlogic S905X4 四核 CPU - 4"></a></td>
-    <td width="33%" align="center"><a href="images/06-application.jpg"><img src="images/grid/06-application.jpg" width="100%" alt="HK1RBOX-X4 Android 媒体播放器主板，搭载 Amlogic S905X4 四核 CPU - 5"></a></td>
-    <td width="33%" align="center"><a href="images/07-application.jpg"><img src="images/grid/07-application.jpg" width="100%" alt="HK1RBOX-X4 Android 媒体播放器主板，搭载 Amlogic S905X4 四核 CPU - 6"></a></td>
+    <td width="33%" align="center"><a href="images/05-application.jpg"><img src="images/grid/05-application.jpg" width="100%" alt="HK1RBOX-X4 安卓嵌入式媒体播放器主板，搭载 Amlogic S905X4 CPU - 4"></a></td>
+    <td width="33%" align="center"><a href="images/06-application.jpg"><img src="images/grid/06-application.jpg" width="100%" alt="HK1RBOX-X4 安卓嵌入式媒体播放器主板，搭载 Amlogic S905X4 CPU - 5"></a></td>
+    <td width="33%" align="center"><a href="images/07-application.jpg"><img src="images/grid/07-application.jpg" width="100%" alt="HK1RBOX-X4 安卓嵌入式媒体播放器主板，搭载 Amlogic S905X4 CPU - 6"></a></td>
   </tr>
   <tr>
-    <td width="33%" align="center"><a href="images/08-application.jpg"><img src="images/grid/08-application.jpg" width="100%" alt="HK1RBOX-X4 Android 媒体播放器主板，搭载 Amlogic S905X4 四核 CPU - 7"></a></td>
-    <td width="33%" align="center"><a href="images/09-application.jpg"><img src="images/grid/09-application.jpg" width="100%" alt="HK1RBOX-X4 Android 媒体播放器主板，搭载 Amlogic S905X4 四核 CPU - 8"></a></td>
-    <td width="33%" align="center"><a href="images/10-ports.jpg"><img src="images/grid/10-ports.jpg" width="100%" alt="HK1RBOX-X4 Android 媒体播放器主板，搭载 Amlogic S905X4 四核 CPU - 9"></a></td>
+    <td width="33%" align="center"><a href="images/08-application.jpg"><img src="images/grid/08-application.jpg" width="100%" alt="HK1RBOX-X4 安卓嵌入式媒体播放器主板，搭载 Amlogic S905X4 CPU - 7"></a></td>
+    <td width="33%" align="center"><a href="images/09-ports.jpg"><img src="images/grid/09-ports.jpg" width="100%" alt="HK1RBOX-X4 安卓嵌入式媒体播放器主板，搭载 Amlogic S905X4 CPU - 8"></a></td>
+    <td width="33%" align="center"><a href="images/10-other.jpg"><img src="images/grid/10-other.jpg" width="100%" alt="HK1RBOX-X4 安卓嵌入式媒体播放器主板，搭载 Amlogic S905X4 CPU - 9"></a></td>
   </tr>
 </table>
 

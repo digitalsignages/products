@@ -63,6 +63,8 @@ The angled rear view shows the port cluster at the side of the housing: HDMI x1,
 
 The rear view shows the mounting plate fixed between the speaker grilles; this plate is the wall mounting point of the unit. The two built-in 5W speakers give the kiosk audio output for announcements and video content without extra hardware.
 
+![Rear mounting plate between two 5W speakers](images/08-back.jpg)
+
 ### Dimensions: 643.6 x 382 x 55.7 mm
 
 The dimension drawing sets out the front, side and rear layouts of the unit. The enclosure measures 643.6 x 382 x 55.7 mm, and the operating temperature range is 0~40 ℃.
@@ -93,7 +95,18 @@ Units ship in protective foam and a reinforced box, with accessories packed sepa
 
 ## Gallery
 
-![HYY-TS-A3270-69 27-Inch Wall Mounted Digital Signage Kiosk with Capacitive Touch and 2560 x 1440 IPS Display](images/03-back.jpg) ![HYY-TS-A3270-69 27-Inch Wall Mounted Digital Signage Kiosk with Capacitive Touch and 2560 x 1440 IPS Display](images/04-side.jpg) ![HYY-TS-A3270-69 27-Inch Wall Mounted Digital Signage Kiosk with Capacitive Touch and 2560 x 1440 IPS Display](images/06-application.jpg)
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="HYY-TS-A3270-69 27-Inch Wall Mounted Digital Signage Kiosk with Capacitive Touch and 2560 x 1440 IPS Display - 1"></a></td>
+    <td width="33%" align="center"><a href="images/03-back.jpg"><img src="images/grid/03-back.jpg" width="100%" alt="HYY-TS-A3270-69 27-Inch Wall Mounted Digital Signage Kiosk with Capacitive Touch and 2560 x 1440 IPS Display - 2"></a></td>
+    <td width="33%" align="center"><a href="images/04-side.jpg"><img src="images/grid/04-side.jpg" width="100%" alt="HYY-TS-A3270-69 27-Inch Wall Mounted Digital Signage Kiosk with Capacitive Touch and 2560 x 1440 IPS Display - 3"></a></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="images/05-dimension.jpg"><img src="images/grid/05-dimension.jpg" width="100%" alt="HYY-TS-A3270-69 27-Inch Wall Mounted Digital Signage Kiosk with Capacitive Touch and 2560 x 1440 IPS Display - 4"></a></td>
+    <td width="33%" align="center"><a href="images/06-application.jpg"><img src="images/grid/06-application.jpg" width="100%" alt="HYY-TS-A3270-69 27-Inch Wall Mounted Digital Signage Kiosk with Capacitive Touch and 2560 x 1440 IPS Display - 5"></a></td>
+    <td width="33%" align="center"><a href="images/07-ports.jpg"><img src="images/grid/07-ports.jpg" width="100%" alt="HYY-TS-A3270-69 27-Inch Wall Mounted Digital Signage Kiosk with Capacitive Touch and 2560 x 1440 IPS Display - 6"></a></td>
+  </tr>
+</table>
 
 ## Contact
 
