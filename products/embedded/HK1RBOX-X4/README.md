@@ -1,8 +1,8 @@
-# HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU
+# Android Embedded Media Player Board with Amlogic S905X4 CPU
 
 > Model: **HK1RBOX-X4** · Brand: EELLNET · [View on the official website](https://www.eellnetsignage.com/products/embedded/hk1rbox-x4-android-media-player-board?utm_source=github&utm_medium=referral&utm_campaign=products)
 
-![HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU](images/01-front.jpg)
+![Android Embedded Media Player Board with Amlogic S905X4 CPU](images/01-front.jpg)
 
 The HK1RBOX-X4 is a compact Android embedded box from EELLNET, built on an Amlogic S905X4 64-bit quad core CPU with 2GB RAM and 16GB storage. As an embedded media player board for commercial displays, it brings HDMI, USB 3.0, USB 2.0, RJ45 Ethernet, WiFi and Bluetooth together in a 122×86×23 mm housing. Units ship as standard or configured to your project, with OEM/ODM customization and a 1-year whole-unit warranty.
 
@@ -100,19 +100,19 @@ The whole unit carries a 1-year warranty. For technical questions or after-sales
 
 <table>
   <tr>
-    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU - 1"></a></td>
-    <td width="33%" align="center"><a href="images/03-front.jpg"><img src="images/grid/03-front.jpg" width="100%" alt="HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU - 2"></a></td>
-    <td width="33%" align="center"><a href="images/04-side.jpg"><img src="images/grid/04-side.jpg" width="100%" alt="HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU - 3"></a></td>
+    <td width="33%" align="center"><a href="images/02-front.jpg"><img src="images/grid/02-front.jpg" width="100%" alt="Android Embedded Media Player Board with Amlogic S905X4 CPU - 1"></a></td>
+    <td width="33%" align="center"><a href="images/03-front.jpg"><img src="images/grid/03-front.jpg" width="100%" alt="Android Embedded Media Player Board with Amlogic S905X4 CPU - 2"></a></td>
+    <td width="33%" align="center"><a href="images/04-side.jpg"><img src="images/grid/04-side.jpg" width="100%" alt="Android Embedded Media Player Board with Amlogic S905X4 CPU - 3"></a></td>
   </tr>
   <tr>
-    <td width="33%" align="center"><a href="images/05-application.jpg"><img src="images/grid/05-application.jpg" width="100%" alt="HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU - 4"></a></td>
-    <td width="33%" align="center"><a href="images/06-application.jpg"><img src="images/grid/06-application.jpg" width="100%" alt="HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU - 5"></a></td>
-    <td width="33%" align="center"><a href="images/07-application.jpg"><img src="images/grid/07-application.jpg" width="100%" alt="HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU - 6"></a></td>
+    <td width="33%" align="center"><a href="images/05-application.jpg"><img src="images/grid/05-application.jpg" width="100%" alt="Android Embedded Media Player Board with Amlogic S905X4 CPU - 4"></a></td>
+    <td width="33%" align="center"><a href="images/06-application.jpg"><img src="images/grid/06-application.jpg" width="100%" alt="Android Embedded Media Player Board with Amlogic S905X4 CPU - 5"></a></td>
+    <td width="33%" align="center"><a href="images/07-application.jpg"><img src="images/grid/07-application.jpg" width="100%" alt="Android Embedded Media Player Board with Amlogic S905X4 CPU - 6"></a></td>
   </tr>
   <tr>
-    <td width="33%" align="center"><a href="images/08-application.jpg"><img src="images/grid/08-application.jpg" width="100%" alt="HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU - 7"></a></td>
-    <td width="33%" align="center"><a href="images/09-ports.jpg"><img src="images/grid/09-ports.jpg" width="100%" alt="HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU - 8"></a></td>
-    <td width="33%" align="center"><a href="images/10-other.jpg"><img src="images/grid/10-other.jpg" width="100%" alt="HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU - 9"></a></td>
+    <td width="33%" align="center"><a href="images/08-application.jpg"><img src="images/grid/08-application.jpg" width="100%" alt="Android Embedded Media Player Board with Amlogic S905X4 CPU - 7"></a></td>
+    <td width="33%" align="center"><a href="images/09-ports.jpg"><img src="images/grid/09-ports.jpg" width="100%" alt="Android Embedded Media Player Board with Amlogic S905X4 CPU - 8"></a></td>
+    <td width="33%" align="center"><a href="images/10-other.jpg"><img src="images/grid/10-other.jpg" width="100%" alt="Android Embedded Media Player Board with Amlogic S905X4 CPU - 9"></a></td>
   </tr>
 </table>
 

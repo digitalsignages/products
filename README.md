@@ -37,7 +37,7 @@ Official website: [www.eellnetsignage.com](https://www.eellnetsignage.com/?utm_s
 
 | Model | Product | Website |
 |---|---|---|
-| [HK1RBOX-X4](products/embedded/HK1RBOX-X4/) | HK1RBOX-X4 Android Embedded Media Player Board with Amlogic S905X4 CPU | [View](https://www.eellnetsignage.com/products/embedded/hk1rbox-x4-android-media-player-board?utm_source=github&utm_medium=referral&utm_campaign=products) |
+| [HK1RBOX-X4](products/embedded/HK1RBOX-X4/) | Android Embedded Media Player Board with Amlogic S905X4 CPU | [View](https://www.eellnetsignage.com/products/embedded/hk1rbox-x4-android-media-player-board?utm_source=github&utm_medium=referral&utm_campaign=products) |
 
 ## Contact
 
