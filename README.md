@@ -37,6 +37,7 @@ Official website: [www.eellnetsignage.com](https://www.eellnetsignage.com/?utm_s
 
 | Model | Product | Website |
 |---|---|---|
+| [ELA016](products/embedded/ELA016/) | Embedded Media Player Box — Android Media Player Board with 4GB RAM, 64GB Storage and 4K×2K UHD Output | [View](https://www.eellnetsignage.com/products/embedded/ela016-embedded-media-player-board?utm_source=github&utm_medium=referral&utm_campaign=products) |
 | [HK1RBOX-X4](products/embedded/HK1RBOX-X4/) | Android Embedded Media Player Board with Amlogic S905X4 CPU | [View](https://www.eellnetsignage.com/products/embedded/hk1rbox-x4-android-media-player-board?utm_source=github&utm_medium=referral&utm_campaign=products) |
 
 ## Contact
@@ -48,4 +49,4 @@ Official website: [www.eellnetsignage.com](https://www.eellnetsignage.com/?utm_s
 
 ---
 
-10 products · Product information from the official website.
+11 products · Product information from the official website.

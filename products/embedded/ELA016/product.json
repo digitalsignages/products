@@ -1,0 +1,120 @@
+{
+  "model": "ELA016",
+  "brand": "EELLNET",
+  "name": {
+    "en": "Embedded Media Player Box — Android Media Player Board with 4GB RAM, 64GB Storage and 4K×2K UHD Output",
+    "zh": "ELA016 嵌入式媒体播放器盒子——Android 媒体播放器主板，4GB 内存、64GB 存储，支持 4K×2K UHD 输出"
+  },
+  "category": {
+    "key": "embedded",
+    "en": "Media Players & Boards",
+    "zh": "播放盒与主板"
+  },
+  "url": {
+    "en": "https://www.eellnetsignage.com/products/embedded/ela016-embedded-media-player-board?utm_source=github&utm_medium=referral&utm_campaign=products",
+    "zh": "https://www.eellnetsignage.com/zh/products/embedded/ela016-embedded-media-player-board?utm_source=github&utm_medium=referral&utm_campaign=products"
+  },
+  "specs": {
+    "en": [
+      {
+        "key": "Operating System",
+        "value": "Android"
+      },
+      {
+        "key": "CPU",
+        "value": "S905X5 Quad Core ARMv9.0 Cortex-A510"
+      },
+      {
+        "key": "Memory (RAM)",
+        "value": "4GB (2GB/8GB Optional)"
+      },
+      {
+        "key": "Storage",
+        "value": "64GB (32/64/128GB Optional)"
+      },
+      {
+        "key": "Network",
+        "value": "WiFi / Bluetooth / Ethernet"
+      },
+      {
+        "key": "Interfaces",
+        "value": "USB2.0 *2,USB3.0 *2,type-c *1,4K*2K UHD Output, HDMI 1.4/2.1b"
+      },
+      {
+        "key": "Power Supply",
+        "value": "DC IN(12V/2A)"
+      },
+      {
+        "key": "Dimensions",
+        "value": "160×100×31 mm"
+      },
+      {
+        "key": "Housing Material",
+        "value": "Plastic"
+      },
+      {
+        "key": "Installation",
+        "value": "Wall Mounted / Desktop / Portable"
+      }
+    ],
+    "zh": [
+      {
+        "key": "操作系统",
+        "value": "安卓"
+      },
+      {
+        "key": "处理器",
+        "value": "S905X5 Quad Core ARMv9.0 Cortex-A510"
+      },
+      {
+        "key": "内存",
+        "value": "4GB (2GB/8GB Optional)"
+      },
+      {
+        "key": "存储",
+        "value": "64GB (32/64/128GB Optional)"
+      },
+      {
+        "key": "网络",
+        "value": "WiFi / 蓝牙 / 有线网口"
+      },
+      {
+        "key": "接口",
+        "value": "USB2.0 *2,USB3.0 *2,type-c *1,4K*2K UHD Output, HDMI 1.4/2.1b"
+      },
+      {
+        "key": "电源",
+        "value": "DC IN(12V/2A)"
+      },
+      {
+        "key": "整机尺寸",
+        "value": "160×100×31 mm"
+      },
+      {
+        "key": "外壳材质",
+        "value": "塑料"
+      },
+      {
+        "key": "安装方式",
+        "value": "壁挂 / 桌面 / 可移动"
+      }
+    ]
+  },
+  "images": [
+    "images/01-front.jpg",
+    "images/02-front.jpg",
+    "images/03-front.jpg",
+    "images/04-front.jpg",
+    "images/05-front.jpg",
+    "images/06-ports.jpg",
+    "images/07-promo.jpg",
+    "images/08-promo.jpg",
+    "images/09-promo.jpg",
+    "images/10-promo.jpg",
+    "images/11-dimension.jpg",
+    "images/12-ports.jpg",
+    "images/13-side.jpg",
+    "images/14-promo.jpg",
+    "images/15-other.jpg"
+  ]
+}
