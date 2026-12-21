@@ -1,0 +1,128 @@
+{
+  "model": "HK1RBOX-X4",
+  "brand": "EELLNET",
+  "name": {
+    "en": "Android Media Player Board with Amlogic S905X4 Quad Core CPU HK1RBOX-X4",
+    "zh": "HK1RBOX-X4 Android 媒体播放器主板，搭载 Amlogic S905X4 四核 CPU"
+  },
+  "category": {
+    "key": "embedded",
+    "en": "Media Players & Boards",
+    "zh": "播放盒与主板"
+  },
+  "url": {
+    "en": "https://www.eellnetsignage.com/products/embedded/hk1rbox-x4-android-media-player-board?utm_source=github&utm_medium=referral&utm_campaign=products",
+    "zh": "https://www.eellnetsignage.com/zh/products/embedded/hk1rbox-x4-android-media-player-board?utm_source=github&utm_medium=referral&utm_campaign=products"
+  },
+  "specs": {
+    "en": [
+      {
+        "key": "Operating System",
+        "value": "Android"
+      },
+      {
+        "key": "CPU",
+        "value": "Amlogic S905X4 64-bit quad core ARM® Cortex™ A55 CPU"
+      },
+      {
+        "key": "Memory (RAM)",
+        "value": "2GB"
+      },
+      {
+        "key": "Storage",
+        "value": "16GB"
+      },
+      {
+        "key": "Network",
+        "value": "WiFi / Bluetooth / Ethernet"
+      },
+      {
+        "key": "Interfaces",
+        "value": "HDMI×1, USB 3.0×1, USB 2.0×1, RJ45×1, TF Card slot×1, 3.5mm earphone, DC power input"
+      },
+      {
+        "key": "Power Supply",
+        "value": "5V 2A"
+      },
+      {
+        "key": "Dimensions",
+        "value": "122×86×23 mm"
+      },
+      {
+        "key": "Net Weight",
+        "value": "0.11 kg"
+      },
+      {
+        "key": "Installation",
+        "value": "Wall Mounted / Desktop / Portable"
+      },
+      {
+        "key": "Operating Temperature",
+        "value": "0~40 ℃"
+      }
+    ],
+    "zh": [
+      {
+        "key": "操作系统",
+        "value": "安卓"
+      },
+      {
+        "key": "处理器",
+        "value": "Amlogic S905X4 64-bit quad core ARM® Cortex™ A55 CPU"
+      },
+      {
+        "key": "内存",
+        "value": "2GB"
+      },
+      {
+        "key": "存储",
+        "value": "16GB"
+      },
+      {
+        "key": "网络",
+        "value": "WiFi / 蓝牙 / 有线网口"
+      },
+      {
+        "key": "接口",
+        "value": "HDMI×1, USB 3.0×1, USB 2.0×1, RJ45×1, TF Card slot×1, 3.5mm earphone, DC power input"
+      },
+      {
+        "key": "电源",
+        "value": "5V 2A"
+      },
+      {
+        "key": "整机尺寸",
+        "value": "122×86×23 mm"
+      },
+      {
+        "key": "净重",
+        "value": "0.11 kg"
+      },
+      {
+        "key": "安装方式",
+        "value": "壁挂 / 桌面 / 可移动"
+      },
+      {
+        "key": "工作温度",
+        "value": "0~40 ℃"
+      }
+    ]
+  },
+  "images": [
+    "images/01-front.jpg",
+    "images/02-front.jpg",
+    "images/03-front.jpg",
+    "images/04-back.jpg",
+    "images/05-side.jpg",
+    "images/06-application.jpg",
+    "images/07-application.jpg",
+    "images/08-application.jpg",
+    "images/09-application.jpg",
+    "images/10-ports.jpg",
+    "images/11-ports.jpg",
+    "images/12-ports.jpg",
+    "images/13-side.jpg",
+    "images/14-application.jpg",
+    "images/15-other.jpg"
+  ]
+}

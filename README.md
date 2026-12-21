@@ -23,6 +23,7 @@ Official website: [www.eellnetsignage.com](https://www.eellnetsignage.com/?utm_s
 | Model | Product | Website |
 |---|---|---|
 | [ELWL110R76STH](products/indoor-lcd/ELWL110R76STH/) | 10.95-Inch L-Shaped Tablet Desktop Digital Signage with 10-Point Capacitive Touch | [View](https://www.eellnetsignage.com/products/indoor-lcd/lcd-advertising-player-l-shaped-tablet-elwl110r76sth?utm_source=github&utm_medium=referral&utm_campaign=products) |
+| [ELWL110R76STV](products/indoor-lcd/ELWL110R76STV/) | 10.95-Inch L-Shaped Portrait Desktop Digital Signage, LCD Advertising Player | [View](https://www.eellnetsignage.com/products/indoor-lcd/l-shaped-portrait-desktop-lcd-advertising-player-elwl110r76stv?utm_source=github&utm_medium=referral&utm_campaign=products) |
 | [HYY-TA1533L](products/indoor-lcd/HYY-TA1533L/) | 15.6 Inch Indoor LCD Advertising Display — Android Desktop Digital Signage with Capacitive Touch and PoE | [View](https://www.eellnetsignage.com/products/indoor-lcd/desktop-digital-signage-15-6-inch?utm_source=github&utm_medium=referral&utm_campaign=products) |
 | [HYY-TA1566](products/indoor-lcd/HYY-TA1566/) | 15.6 Inch Wall Mounted LCD Advertising Player with 10-Point Capacitive Touch and Android | [View](https://www.eellnetsignage.com/products/indoor-lcd/15-6-inch-wall-mounted-lcd-advertising-player?utm_source=github&utm_medium=referral&utm_campaign=products) |
 
@@ -31,6 +32,12 @@ Official website: [www.eellnetsignage.com](https://www.eellnetsignage.com/?utm_s
 | Model | Product | Website |
 |---|---|---|
 | [HYY-TS-A3270-69](products/interactive-kiosk/HYY-TS-A3270-69/) | HYY-TS-A3270-69 27-Inch Wall Mounted Digital Signage Kiosk with Capacitive Touch and 2560 x 1440 IPS Display | [View](https://www.eellnetsignage.com/products/interactive-kiosk/hyy-ts-a3270-69-wall-mounted-digital-signage-kiosk?utm_source=github&utm_medium=referral&utm_campaign=products) |
+
+## Media Players & Boards
+
+| Model | Product | Website |
+|---|---|---|
+| [HK1RBOX-X4](products/embedded/HK1RBOX-X4/) | Android Media Player Board with Amlogic S905X4 Quad Core CPU HK1RBOX-X4 | [View](https://www.eellnetsignage.com/products/embedded/hk1rbox-x4-android-media-player-board?utm_source=github&utm_medium=referral&utm_campaign=products) |
 
 ## Contact
 
@@ -41,4 +48,4 @@ Official website: [www.eellnetsignage.com](https://www.eellnetsignage.com/?utm_s
 
 ---
 
-8 products · Product information from the official website.
+10 products · Product information from the official website.
