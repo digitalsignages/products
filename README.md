@@ -12,6 +12,12 @@ Official website: [www.eellnetsignage.com](https://www.eellnetsignage.com/?utm_s
 | [ELWF110R76ST](products/tablet/ELWF110R76ST/) | 10.95 Inch Android Commercial Tablet with 10-Point Capacitive Touch and PoE | [View](https://www.eellnetsignage.com/products/tablet/elwf110r76st-android-commercial-tablet?utm_source=github&utm_medium=referral&utm_campaign=products) |
 | [XN140T-3588](products/tablet/XN140T-3588/) | 14-inch Commercial Tablet with RK3588, 8GB RAM and 128GB Storage | [View](https://www.eellnetsignage.com/products/tablet/xn140t-3588-commercial-tablet?utm_source=github&utm_medium=referral&utm_campaign=products) |
 
+## Digital Signage Accessories
+
+| Model | Product | Website |
+|---|---|---|
+| [ELA22](products/accessories/ELA22/) | USB Telephone Handset – IP65 Digital Signage Accessory | [View](https://www.eellnetsignage.com/products/accessories/ela22-usb-telephone-handset?utm_source=github&utm_medium=referral&utm_campaign=products) |
+
 ## Display Modules
 
 | Model | Product | Website |
@@ -49,4 +55,4 @@ Official website: [www.eellnetsignage.com](https://www.eellnetsignage.com/?utm_s
 
 ---
 
-11 products · Product information from the official website.
+12 products · Product information from the official website.

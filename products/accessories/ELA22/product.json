@@ -1,0 +1,139 @@
+{
+  "model": "ELA22",
+  "brand": "EELLNET",
+  "name": {
+    "en": "USB Telephone Handset – IP65 Digital Signage Accessory",
+    "zh": "USB 电话手柄 – IP65 数字标牌配件"
+  },
+  "category": {
+    "key": "accessories",
+    "en": "Digital Signage Accessories",
+    "zh": "数字标牌配件"
+  },
+  "url": {
+    "en": "https://www.eellnetsignage.com/products/accessories/ela22-usb-telephone-handset?utm_source=github&utm_medium=referral&utm_campaign=products",
+    "zh": "https://www.eellnetsignage.com/zh/products/accessories/ela22-usb-telephone-handset?utm_source=github&utm_medium=referral&utm_campaign=products"
+  },
+  "specs": {
+    "en": [
+      {
+        "key": "Connector",
+        "value": "USB"
+      },
+      {
+        "key": "Material",
+        "value": "ABS"
+      },
+      {
+        "key": "Product Dimensions",
+        "value": "Handset width 44.6; Housing length 172.5; Top to cord outlet 175.7; Upper thickness 18.2; Lower thickness 15.7"
+      },
+      {
+        "key": "Coiled Cord",
+        "value": "Standard 4-core PVC"
+      },
+      {
+        "key": "Coiled Cord Length",
+        "value": "250 mm"
+      },
+      {
+        "key": "Internal Magnet",
+        "value": "Included"
+      },
+      {
+        "key": "Operating Frequency",
+        "value": "300~3400 Hz"
+      },
+      {
+        "key": "Sending Loudness Rating (SLR)",
+        "value": "5~15 dB"
+      },
+      {
+        "key": "Receiving Loudness Rating (RLR)",
+        "value": "-7~2 dB"
+      },
+      {
+        "key": "Sidetone Masking Rating (STMR)",
+        "value": "≥ 7 dB"
+      },
+      {
+        "key": "Transmitter",
+        "value": "Electret, -34 dB"
+      },
+      {
+        "key": "Receiver",
+        "value": "Dynamic, 150 Ω"
+      },
+      {
+        "key": "Operating Temperature",
+        "value": "-30~50 °C"
+      },
+      {
+        "key": "Ingress Protection",
+        "value": "IP65"
+      }
+    ],
+    "zh": [
+      {
+        "key": "接口",
+        "value": "USB"
+      },
+      {
+        "key": "材质",
+        "value": "ABS"
+      },
+      {
+        "key": "产品尺寸",
+        "value": "Handset width 44.6; Housing length 172.5; Top to cord outlet 175.7; Upper thickness 18.2; Lower thickness 15.7"
+      },
+      {
+        "key": "卷线材质与线芯",
+        "value": "Standard 4-core PVC"
+      },
+      {
+        "key": "卷线长度",
+        "value": "250 mm"
+      },
+      {
+        "key": "内置磁铁",
+        "value": "Included"
+      },
+      {
+        "key": "工作频率",
+        "value": "300~3400 Hz"
+      },
+      {
+        "key": "发送响度评定值（SLR）",
+        "value": "5~15 dB"
+      },
+      {
+        "key": "接收响度评定值（RLR）",
+        "value": "-7~2 dB"
+      },
+      {
+        "key": "侧音掩蔽评定值（STMR）",
+        "value": "≥ 7 dB"
+      },
+      {
+        "key": "送话器",
+        "value": "Electret, -34 dB"
+      },
+      {
+        "key": "受话器",
+        "value": "Dynamic, 150 Ω"
+      },
+      {
+        "key": "工作温度",
+        "value": "-30~50 °C"
+      },
+      {
+        "key": "防护等级",
+        "value": "IP65"
+      }
+    ]
+  },
+  "images": [
+    "images/01-front.jpg",
+    "images/02-dimension.jpg"
+  ]
+}
