@@ -1,0 +1,207 @@
+{
+  "model": "ELEM109M81M",
+  "brand": "EELLNET",
+  "name": {
+    "en": "10.95-Inch Android Commercial Tablet with Docking Interface and 4GB RAM",
+    "zh": "10.95 英寸 Android 商用平板，带底座接口和 4GB 内存"
+  },
+  "category": {
+    "key": "tablet",
+    "en": "Commercial Tablets",
+    "zh": "商用平板"
+  },
+  "url": {
+    "en": "https://www.eellnetsignage.com/products/tablet/elem109m81m-android-commercial-tablet?utm_source=github&utm_medium=referral&utm_campaign=products",
+    "zh": "https://www.eellnetsignage.com/zh/products/tablet/elem109m81m-android-commercial-tablet?utm_source=github&utm_medium=referral&utm_campaign=products"
+  },
+  "specs": {
+    "en": [
+      {
+        "key": "Screen Size",
+        "value": "10.95 inch"
+      },
+      {
+        "key": "Resolution",
+        "value": "1200×1920"
+      },
+      {
+        "key": "Aspect Ratio",
+        "value": "16:10"
+      },
+      {
+        "key": "Brightness",
+        "value": "280 nits"
+      },
+      {
+        "key": "Contrast Ratio",
+        "value": "1500:1"
+      },
+      {
+        "key": "Viewing Angle",
+        "value": "R/L 80/80, U/D 80/80 °"
+      },
+      {
+        "key": "Touch Type",
+        "value": "Capacitive Touch"
+      },
+      {
+        "key": "Touch Points",
+        "value": "10"
+      },
+      {
+        "key": "Operating System",
+        "value": "Android"
+      },
+      {
+        "key": "CPU",
+        "value": "MT8781, 2x Arm Cortex-A76 + 6x Arm Cortex-A55"
+      },
+      {
+        "key": "Memory (RAM)",
+        "value": "4GB"
+      },
+      {
+        "key": "Storage",
+        "value": "64GB"
+      },
+      {
+        "key": "Network",
+        "value": "WiFi / Bluetooth"
+      },
+      {
+        "key": "Speakers",
+        "value": "8Ω/1W *4"
+      },
+      {
+        "key": "Interfaces",
+        "value": "Type-C (Charging and OTG), 3.5mm headphone jack, TF (up to 512GB), Docking"
+      },
+      {
+        "key": "Power Supply",
+        "value": "12V/2A standard; optional 5V/2A, 12V/5A"
+      },
+      {
+        "key": "Dimensions",
+        "value": "257.3×169.46×9.85 mm"
+      },
+      {
+        "key": "Net Weight",
+        "value": "0.51 kg"
+      },
+      {
+        "key": "Installation",
+        "value": "Desktop / Portable"
+      },
+      {
+        "key": "Operating Temperature",
+        "value": "0~40 ℃"
+      },
+      {
+        "key": "Certifications",
+        "value": "CE / FCC / RoHS"
+      }
+    ],
+    "zh": [
+      {
+        "key": "屏幕尺寸",
+        "value": "10.95 inch"
+      },
+      {
+        "key": "分辨率",
+        "value": "1200×1920"
+      },
+      {
+        "key": "屏幕比例",
+        "value": "16:10"
+      },
+      {
+        "key": "亮度",
+        "value": "280 nits"
+      },
+      {
+        "key": "对比度",
+        "value": "1500:1"
+      },
+      {
+        "key": "可视角度",
+        "value": "R/L 80/80, U/D 80/80 °"
+      },
+      {
+        "key": "触摸类型",
+        "value": "电容触摸"
+      },
+      {
+        "key": "触摸点数",
+        "value": "10"
+      },
+      {
+        "key": "操作系统",
+        "value": "安卓"
+      },
+      {
+        "key": "处理器",
+        "value": "MT8781, 2x Arm Cortex-A76 + 6x Arm Cortex-A55"
+      },
+      {
+        "key": "内存",
+        "value": "4GB"
+      },
+      {
+        "key": "存储",
+        "value": "64GB"
+      },
+      {
+        "key": "网络",
+        "value": "WiFi / 蓝牙"
+      },
+      {
+        "key": "喇叭",
+        "value": "8Ω/1W *4"
+      },
+      {
+        "key": "接口",
+        "value": "Type-C (Charging and OTG), 3.5mm headphone jack, TF (up to 512GB), Docking"
+      },
+      {
+        "key": "电源",
+        "value": "12V/2A standard; optional 5V/2A, 12V/5A"
+      },
+      {
+        "key": "整机尺寸",
+        "value": "257.3×169.46×9.85 mm"
+      },
+      {
+        "key": "净重",
+        "value": "0.51 kg"
+      },
+      {
+        "key": "安装方式",
+        "value": "桌面 / 可移动"
+      },
+      {
+        "key": "工作温度",
+        "value": "0~40 ℃"
+      },
+      {
+        "key": "认证",
+        "value": "CE / FCC / RoHS"
+      }
+    ]
+  },
+  "images": [
+    "images/01-front.jpg",
+    "images/02-front.jpg",
+    "images/03-front.jpg",
+    "images/04-back.jpg",
+    "images/05-back.jpg",
+    "images/06-side.jpg",
+    "images/07-side.jpg",
+    "images/08-ports.jpg",
+    "images/09-promo.jpg",
+    "images/10-other.jpg",
+    "images/11-promo.jpg",
+    "images/12-promo.jpg",
+    "images/13-dimension.jpg",
+    "images/14-dimension.jpg"
+  ]
+}
